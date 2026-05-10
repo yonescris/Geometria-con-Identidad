@@ -1,0 +1,1794 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>2026051003154765NIRO</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260510031547FW6399</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>GEOMETRÍA CON IDENTIDAD</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Diseño de logotipos mediante tangencias</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Cristina Armayones Gracia</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Situación de Aprendizaje para 4º de ESO (Dibujo Técnico) centrada en el diseño de logotipos mediante trazados de tangencias y enlaces. El recurso cubre el ciclo completo de diseño: análisis real, trazado manual con precisión técnica, digitalización en LibreCAD y publicación de un manual de identidad visual, combinando aprendizaje técnico y herramientas digitales profesionales.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778373270579</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_extraHeadContent</key>
+    <value>Geometría con Identidad</value>
+  </odeProperty>
+  <odeProperty>
+    <key>footer</key>
+    <value>SdA. Tangencias</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-moyq9ywg-wxka9xmj5</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Geometría con Identidad</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Geometría con Identidad</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Geometría con Identidad</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moyq9ywg-wxka9xmj5</odePageId>
+      <odeBlockId>block-1778327186519-tjxy9s2s0</odeBlockId>
+      <blockName>¿Por qué funcionan los logotipos?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moyq9ywg-wxka9xmj5</odePageId>
+          <odeBlockId>block-1778327186519-tjxy9s2s0</odeBlockId>
+          <odeIdeviceId>idevice-1778327186513-f0o0h58p0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¿Alguna vez te has preguntado por qué el logo de Apple nos resulta tan atractivo o por qué el de Nike nos transmite sensación de velocidad? Esto no es casualidad, los logotipos de las grandes marcas que conocemos no están hechos "a ojo", sino que siguen las reglas geométricas de las tangencias y los enlaces.</p>
+<p><br /></p>
+<p><img src="{{context_path}}/content/resources/Logotipo Apple_.jpg" width="1536" height="570" alt="Geometría del logo de Apple" /></p>
+<p style="text-align: center;"><a href="https://infogeometria.blogspot.com/2021/09/tangents-logos-i.html" title="">infogeometria.blogspot.com. <em>Geometría y evolución del logotipo de Apple</em></a> (<a href="https://creativecommons.org/licenses/by/4.0/legalcode.en">CC BY-SA 4.0</a>)</p>
+<p><br /></p>
+<p><br />En esta situación de aprendizaje vais a dejar de ser meros consumidores para convertiros en profesionales del diseño gráfico. Así que,<strong> ¡Bienvenidos a vuestra propia agencia de diseño!</strong></p>
+<p><strong><img src="{{context_path}}/content/resources/Introducción.png" width="1536" height="527" alt="Portada de la SdA. Geometría con Identidad" /></strong></p>
+<p><br /></p>
+<p>Vuestro reto será crear la<strong> identidad visual y el logotipo de vuestra propia marca</strong>, utilizando una de las herramientas más potentes del dibujo técnico: las tangencias. ¡Preparaos para redescubrir la geometría que os rodea!</p>
+<p></p>
+<p><br /></p>
+<dl class="exe-dl">
+<dt>¿Qué vamos a conseguir?</dt>
+<dd>
+<p>• Aprenderéis a ver tangencias en el mundo real<br />• Dominaréis el trazado técnico de precisión<br />• Daréis el salto al diseño asistido por ordenador (CAD)<br />• Publicaréis vuestro propio Manual de Identidad Visual en la red</p>
+<p> </p>
+</dd>
+</dl>
+<p></p>
+<p style="text-align: center;"><img src="{{context_path}}/content/resources/graphic-designer-making-logo-notebook.jpg" width="374" height="249" alt="Diseñadora creando un logotipo" />  <img src="{{context_path}}/content/resources/hand-holding-notebook-with-drew-brand-logo-creative-design-ideas.jpg" width="242" height="250" alt="Cuaderno de bocetos" /></p>
+<p style="text-align: center;"><img src="{{context_path}}/content/resources/8069901.jpg" width="627" height="243" alt="Manual de marca" /></p>
+<p style="text-align: center;">Freepik. <em><a href="https://www.magnific.com/es/foto-gratis/disenador-grafico-haciendo-logo-cuaderno_19673136.htm#from_element=cross_selling__photo" title="">Diseñador gráfico haciendo un logo en un cuaderno</a></em> / <em title=""><a href="https://www.magnific.com/es/foto-gratis/mano-que-sostiene-cuaderno-drew-brand-logo-ideas-diseno-creativo_2760667.htm#fromView=search&amp;page=1&amp;position=1&amp;uuid=ca0acaa9-6e7e-4d7f-9e8b-16bb602c0b8d&amp;query=logotipo+bocetos">Mano que sostiene el cuaderno con Drew Brand Logo Ideas de diseño creativo</a> /</em> <em title=""><a href="https://www.magnific.com/es/vector-gratis/folleto-manual-marca-diseno-plano_33721261.htm#fromView=search&amp;page=1&amp;position=0&amp;uuid=3020572a-a392-4c99-bed7-887307d81857&amp;query=manual+identidad+corporativa+logotipo">Folleto manual de marca de diseño plano</a>. </em>(<a href="https://www.magnific.com/es/app" title="">Designed by Freepik-magnific.com</a>)</p>
+<dl class="exe-dl">
+<dd>
+<p></p>
+</dd>
+</dl>
+<p style="text-align: center;"><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778327186513-f0o0h58p0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¿Alguna vez te has preguntado por qué el logo de Apple nos resulta tan atractivo o por qué el de Nike nos transmite sensación de velocidad? Esto no es casualidad, los logotipos de las grandes marcas que conocemos no están hechos \"a ojo\", sino que siguen las reglas geométricas de las tangencias y los enlaces.</p>\n<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/Logotipo Apple_.jpg\" width=\"1536\" height=\"570\" alt=\"Geometría del logo de Apple\" /></p>\n<p style=\"text-align: center;\"><a href=\"https://infogeometria.blogspot.com/2021/09/tangents-logos-i.html\" title=\"\">infogeometria.blogspot.com. <em>Geometría y evolución del logotipo de Apple</em></a> (<a href=\"https://creativecommons.org/licenses/by/4.0/legalcode.en\">CC BY-SA 4.0</a>)</p>\n<p><br /></p>\n<p><br />En esta situación de aprendizaje vais a dejar de ser meros consumidores para convertiros en profesionales del diseño gráfico. Así que,<strong> ¡Bienvenidos a vuestra propia agencia de diseño!</strong></p>\n<p><strong><img src=\"{{context_path}}/content/resources/Introducción.png\" width=\"1536\" height=\"527\" alt=\"Portada de la SdA. Geometría con Identidad\" /></strong></p>\n<p><br /></p>\n<p>Vuestro reto será crear la<strong> identidad visual y el logotipo de vuestra propia marca</strong>, utilizando una de las herramientas más potentes del dibujo técnico: las tangencias. ¡Preparaos para redescubrir la geometría que os rodea!</p>\n<p></p>\n<p><br /></p>\n<dl class=\"exe-dl\">\n<dt>¿Qué vamos a conseguir?</dt>\n<dd>\n<p>• Aprenderéis a ver tangencias en el mundo real<br />• Dominaréis el trazado técnico de precisión<br />• Daréis el salto al diseño asistido por ordenador (CAD)<br />• Publicaréis vuestro propio Manual de Identidad Visual en la red</p>\n<p> </p>\n</dd>\n</dl>\n<p></p>\n<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/graphic-designer-making-logo-notebook.jpg\" width=\"374\" height=\"249\" alt=\"Diseñadora creando un logotipo\" />  <img src=\"{{context_path}}/content/resources/hand-holding-notebook-with-drew-brand-logo-creative-design-ideas.jpg\" width=\"242\" height=\"250\" alt=\"Cuaderno de bocetos\" /></p>\n<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/8069901.jpg\" width=\"627\" height=\"243\" alt=\"Manual de marca\" /></p>\n<p style=\"text-align: center;\">Freepik. <em><a href=\"https://www.magnific.com/es/foto-gratis/disenador-grafico-haciendo-logo-cuaderno_19673136.htm#from_element=cross_selling__photo\" title=\"\">Diseñador gráfico haciendo un logo en un cuaderno</a></em> / <em title=\"\"><a href=\"https://www.magnific.com/es/foto-gratis/mano-que-sostiene-cuaderno-drew-brand-logo-ideas-diseno-creativo_2760667.htm#fromView=search&amp;page=1&amp;position=1&amp;uuid=ca0acaa9-6e7e-4d7f-9e8b-16bb602c0b8d&amp;query=logotipo+bocetos\">Mano que sostiene el cuaderno con Drew Brand Logo Ideas de diseño creativo</a> /</em> <em title=\"\"><a href=\"https://www.magnific.com/es/vector-gratis/folleto-manual-marca-diseno-plano_33721261.htm#fromView=search&amp;page=1&amp;position=0&amp;uuid=3020572a-a392-4c99-bed7-887307d81857&amp;query=manual+identidad+corporativa+logotipo\">Folleto manual de marca de diseño plano</a>. </em>(<a href=\"https://www.magnific.com/es/app\" title=\"\">Designed by Freepik-magnific.com</a>)</p>\n<dl class=\"exe-dl\">\n<dd>\n<p></p>\n</dd>\n</dl>\n<p style=\"text-align: center;\"><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moyq9ywj-9cipekk6z</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Design Hub - Agencia de Diseño</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Design Hub - Agencia de Diseño</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Agencia de diseño gráfico</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Design Hub - Agencia de Diseño</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moyq9ywj-9cipekk6z</odePageId>
+      <odeBlockId>block-1778354929851-ttbdvwj2r</odeBlockId>
+      <blockName>Bienvenidos a vuestro Estudio de Diseño</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moyq9ywj-9cipekk6z</odePageId>
+          <odeBlockId>block-1778354929851-ttbdvwj2r</odeBlockId>
+          <odeIdeviceId>idevice-1778354929844-0rm80oiin</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¿Os imagináis diseñar la marca que todo el mundo reconozca?</p>
+<p>Esa será vuestra misión en esta situación de aprendizaje: vais a trabajar como una auténtica agencia de diseño y este será vuestro centro de operaciones. Aquí encontraréis todo lo necesario para transformar una idea en un producto profesional. A lo largo de las próximas 8 sesiones, trabajaréis en equipos de 2 o 3 personas para dar vida a una marca única.</p>
+<p>Una buena agencia debe planificar y desarrollar adecuadamente todas las fases de un proyecto para obtener un resultado óptimo. Desde este centro de operaciones podéis consultar y acceder a toda las fases de forma rápida de sencilla:</p>
+<div class="exe-fx exe-accordion">
+<h2><a href="briefing-conceptualizacion-del-proyecto.html" title="">Briefing</a></h2>
+<ul>
+<li>Las reglas del juego</li>
+<li>Qué debéis entregar</li>
+</ul>
+<h2><a href="workflow-de-la-idea-a-la-publicacion.html" title="">Workflow</a></h2>
+<ul>
+<li>Calendario de trabajo paso a paso</li>
+<li>Deadline (fechas de entrega)</li>
+</ul>
+<h2><a href="creative-lab-recursos-y-etica-digital.html" title="">Creative Lab</a></h2>
+<ul>
+<li>Recursos</li>
+<li>Tutoriales</li>
+<li>Consejos de seguridad digital</li>
+</ul>
+<h2><a href="quality-check-evaluacion-y-feedback.html" title="">Quality Check</a></h2>
+<ul>
+<li>Cómo se va a evaluar vuestro trabajo</li>
+</ul>
+</div>
+<p style="text-align: center;"><br /></p>
+<p style="text-align: center;">"<em>El diseño es la inteligencia hecha visible</em>", Alina Wheeler.</p>
+<p style="text-align: center;"><br /></p>
+<p style="text-align: center;"><strong><span style="font-size: 18pt;">¡Empezamos!</span></strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778354929844-0rm80oiin","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¿Os imagináis diseñar la marca que todo el mundo reconozca?</p>\n<p>Esa será vuestra misión en esta situación de aprendizaje: vais a trabajar como una auténtica agencia de diseño y este será vuestro centro de operaciones. Aquí encontraréis todo lo necesario para transformar una idea en un producto profesional. A lo largo de las próximas 8 sesiones, trabajaréis en equipos de 2 o 3 personas para dar vida a una marca única.</p>\n<p>Una buena agencia debe planificar y desarrollar adecuadamente todas las fases de un proyecto para obtener un resultado óptimo. Desde este centro de operaciones podéis consultar y acceder a toda las fases de forma rápida de sencilla:</p>\n<div class=\"exe-fx exe-accordion\">\n<h2><a href=\"exe-node:page-1778355767240-efpz4865o\" title=\"\">Briefing</a></h2>\n<ul>\n<li>Las reglas del juego</li>\n<li>Qué debéis entregar</li>\n</ul>\n<h2><a href=\"exe-node:page-moyq9ywj-1bbxco4b9\" title=\"\">Workflow</a></h2>\n<ul>\n<li>Calendario de trabajo paso a paso</li>\n<li>Deadline (fechas de entrega)</li>\n</ul>\n<h2><a href=\"exe-node:page-1778355722390-nrm03rqyb\" title=\"\">Creative Lab</a></h2>\n<ul>\n<li>Recursos</li>\n<li>Tutoriales</li>\n<li>Consejos de seguridad digital</li>\n</ul>\n<h2><a href=\"exe-node:page-1778355809454-n0h2a12xh\" title=\"\">Quality Check</a></h2>\n<ul>\n<li>Cómo se va a evaluar vuestro trabajo</li>\n</ul>\n</div>\n<p style=\"text-align: center;\"><br /></p>\n<p style=\"text-align: center;\">\"<em>El diseño es la inteligencia hecha visible</em>\", Alina Wheeler.</p>\n<p style=\"text-align: center;\"><br /></p>\n<p style=\"text-align: center;\"><strong><span style=\"font-size: 18pt;\">¡Empezamos!</span></strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778355767240-efpz4865o</odePageId>
+  <odeParentPageId>page-moyq9ywj-9cipekk6z</odeParentPageId>
+  <pageName>Briefing: Conceptualización del Proyecto</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Briefing: Conceptualización del Proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Briefing: Conceptualización del Proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778355767240-efpz4865o</odePageId>
+      <odeBlockId>block-1778360249213-hvr27coaa</odeBlockId>
+      <blockName>El Encargo: Manual de Identidad Visual</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778355767240-efpz4865o</odePageId>
+          <odeBlockId>block-1778360249213-hvr27coaa</odeBlockId>
+          <odeIdeviceId>idevice-1778360249211-1njofzcc3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Vuestra misión es aplicar la precisión de las tangencias para crear un logotipo profesional, pasando del boceto a mano alzada a un diseño profesional digitalizado en CAD. </p>
+<p>Para ello, tendréis que elaborar un Dossier Digital de Identidad Corporativa que recojerá todo el proceso creativo:</p>
+<ul>
+<li><strong>Ideación y Valores:</strong> Nombre de la empresa, moodboard y valores que representa, tipografía y paleta de color.</li>
+<li><strong>Bocetos iniciales:</strong> El proceso de búsqueda creativa (escaneados o fotos).</li>
+<li><strong>Lámina Técnica: </strong>Diseño final del logo. Aquí debéis marcar con precisión los centros (O) y puntos de tangencia (T).</li>
+<li><strong>Versión Digital (CAD): </strong>El trazado limpio realizado con LibreCAD.</li>
+</ul>
+<p>Finalmente, cada grupo publicará de forma digital su Dossier de Identidad Corporativa en Issuu para que pueda consultarse como una revista digital real.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778360249211-1njofzcc3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Vuestra misión es aplicar la precisión de las tangencias para crear un logotipo profesional, pasando del boceto a mano alzada a un diseño profesional digitalizado en CAD. </p>\n<p>Para ello, tendréis que elaborar un Dossier Digital de Identidad Corporativa que recojerá todo el proceso creativo:</p>\n<ul>\n<li><strong>Ideación y Valores:</strong> Nombre de la empresa, moodboard y valores que representa, tipografía y paleta de color.</li>\n<li><strong>Bocetos iniciales:</strong> El proceso de búsqueda creativa (escaneados o fotos).</li>\n<li><strong>Lámina Técnica: </strong>Diseño final del logo. Aquí debéis marcar con precisión los centros (O) y puntos de tangencia (T).</li>\n<li><strong>Versión Digital (CAD): </strong>El trazado limpio realizado con LibreCAD.</li>\n</ul>\n<p>Finalmente, cada grupo publicará de forma digital su Dossier de Identidad Corporativa en Issuu para que pueda consultarse como una revista digital real.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778355767240-efpz4865o</odePageId>
+      <odeBlockId>block-1778361458838-p5k9w0yhn</odeBlockId>
+      <blockName>Producto final</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778355767240-efpz4865o</odePageId>
+          <odeBlockId>block-1778361458838-p5k9w0yhn</odeBlockId>
+          <odeIdeviceId>idevice-1778361458836-jmouk1zxu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/mceclip4.png" /></p>
+<p style="text-align: center;">Elaboración propia. <em title="">Producto final.</em> (<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a>)</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778361458836-jmouk1zxu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/mceclip4.png\" /></p>\n<p style=\"text-align: center;\">Elaboración propia. <em title=\"\">Producto final.</em> (<a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.es\">CC BY-SA 4.0</a>)</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moyq9ywj-1bbxco4b9</odePageId>
+  <odeParentPageId>page-moyq9ywj-9cipekk6z</odeParentPageId>
+  <pageName>Workflow: De la Idea a la Publicación</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Workflow: De la Idea a la Publicación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Temporalización</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Workflow: De la Idea a la Publicación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moyq9ywj-1bbxco4b9</odePageId>
+      <odeBlockId>block-1778362311666-qz9jwr50l</odeBlockId>
+      <blockName>Planificación del proyecto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moyq9ywj-1bbxco4b9</odePageId>
+          <odeBlockId>block-1778362311666-qz9jwr50l</odeBlockId>
+          <odeIdeviceId>idevice-1778362311659-qsup5a237</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta sección encontrarás nuestra Hoja de Ruta. Como en cualquier agencia profesional, el cumplimiento de los plazos y el orden en las fases de trabajo son la clave del éxito. Sigue este calendario para transformar tu concepto en una marca real.</p>
+<div class="exe-fx exe-accordion">
+<h2>Sesión 1: Caza de Tangencias</h2>
+<p><strong></strong><br /></p>
+<ul>
+<li><strong>¿En qué consiste?</strong> ¡Salimos del aula! Vuestra misión es detectar enlaces y tangencias en el entorno real del centro. No solo están en los libros; la arquitectura y el mobiliario están llenos de geometría.</li>
+<li><strong>Agrupamiento:</strong> Parejas.</li>
+<li><strong>Herramientas: </strong>Cámara del móvil o tablet y la App Canva (para una edición rápida marcando las líneas geométricas sobre la foto).</li>
+<li><strong>Entregable: </strong>Subida de las fotos editadas al portafolio del grupo.</li>
+</ul>
+<p><br /></p>
+<h2>Sesiones 2-3: Anatomía de un Logo</h2>
+<p><strong></strong><br /></p>
+<ul>
+<li><strong>¿En qué consiste?</strong> Haremos "ingeniería inversa". Analizaremos cómo se construyeron marcas icónicas (Apple, Nike, Twitter...) descomponiéndolas en sus arcos y rectas originales. Aprenderemos a ver los centros (O) y puntos de tangencia (T) ocultos.</li>
+<li><strong>Agrupamiento:</strong> Parejas.</li>
+<li><strong>Herramientas:</strong> Navegador web para consultar el muro de recursos de Padlet y vuestro estuche técnico (compás, escuadra y cartabón).</li>
+<li><strong>Entregable:</strong> Croquis analítico de un logotipo famoso.</li>
+</ul>
+<p><br /></p>
+<h2>Sesión 4: Proyecto Fase 1_ Ideación</h2>
+<p><strong></strong><br /></p>
+<ul>
+<li><strong>¿En qué consiste?</strong> Definición de la identidad. Debéis elegir el nombre de vuestra empresa y sus valores (¿sois una empresa tecnológica, ecológica, deportiva?). Crearemos un Moodboard de inspiración y elegiremos nuestra paleta cromática profesional.</li>
+<li><strong>Agrupamiento:</strong> Agencia (Pequeño grupo de 2-3 personas).</li>
+<li><strong>Herramientas: </strong>Canva o Genially.</li>
+<li><strong>Entregable:</strong> Nombre, Moodboard y selección de tipografías y paletas de color.</li>
+</ul>
+<p><br /></p>
+<h2>Sesiones 5-6: Proyecto Fase 2_ Contrucción técnica</h2>
+<p><strong></strong><br /></p>
+<ul>
+<li><strong>¿En qué consiste?</strong> Es el momento de la verdad: el trazado manual. Aplicando los casos de tangencia estudiados, dibujaréis vuestro logotipo con precisión milimétrica en una lámina técnica. Es fundamental que todos los trazados auxiliares sean visibles.</li>
+<li><strong>Agrupamiento:</strong> Agencia.</li>
+<li><strong>Herramientas: </strong>Lámina de dibujo, lápiz 2H y HB, compás, escuadra y cartabón.</li>
+<li><strong>Entregable:</strong> Lámina técnica finalizada, indicando centros y puntos de tangencia.</li>
+</ul>
+<p><br /></p>
+<h2>Sesión 7: Proyecto Fase 3_ Digitalización CAD</h2>
+<p><strong></strong><br /></p>
+<ul>
+<li><strong>¿En qué consiste? </strong>Saltamos al software profesional. Aprenderéis a usar LibreCAD para vectorizar vuestro diseño manual. La precisión digital os permitirá crear un archivo escalable que nunca pierde calidad.</li>
+<li><strong>Agrupamiento:</strong> Agencia.</li>
+<li><strong>Herramientas: </strong>Software LibreCAD (Consulta el "Manual de errores comunes" en el Lab si te atascas).</li>
+<li><strong>Entregable:</strong> Archivo vectorial del logotipo (.dxf o .pdf).</li>
+</ul>
+<p><br /></p>
+<h2>Sesión 8: Publicamos nuestro Manual de Identidad Visual</h2>
+<p><strong></strong><br /></p>
+<ul>
+<li><strong>¿En qué consiste?</strong> Montaje del Dossier final. Uniremos todo el proceso en un manual elegante que subiremos a Issuu para que sea "hojeable" por todo el mundo. Terminaremos con una sesión de "crítica constructiva" evaluando los proyectos de otras agencias.</li>
+<li><strong>Agrupamiento:</strong> Agencia (Producción) e Individual (Evaluación mediante la Diana).</li>
+<li><strong>Herramientas: </strong>Canva (maquetación) e Issuu (publicación digital).</li>
+<li><strong>Entregable:</strong> Enlace al Manual de Identidad Visual y registro de coevaluación.</li>
+</ul>
+<p><br /></p>
+</div>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778362311659-qsup5a237","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta sección encontrarás nuestra Hoja de Ruta. Como en cualquier agencia profesional, el cumplimiento de los plazos y el orden en las fases de trabajo son la clave del éxito. Sigue este calendario para transformar tu concepto en una marca real.</p>\n<div class=\"exe-fx exe-accordion\">\n<h2>Sesión 1: Caza de Tangencias</h2>\n<p><strong></strong><br /></p>\n<ul>\n<li><strong>¿En qué consiste?</strong> ¡Salimos del aula! Vuestra misión es detectar enlaces y tangencias en el entorno real del centro. No solo están en los libros; la arquitectura y el mobiliario están llenos de geometría.</li>\n<li><strong>Agrupamiento:</strong> Parejas.</li>\n<li><strong>Herramientas: </strong>Cámara del móvil o tablet y la App Canva (para una edición rápida marcando las líneas geométricas sobre la foto).</li>\n<li><strong>Entregable: </strong>Subida de las fotos editadas al portafolio del grupo.</li>\n</ul>\n<p><br /></p>\n<h2>Sesiones 2-3: Anatomía de un Logo</h2>\n<p><strong></strong><br /></p>\n<ul>\n<li><strong>¿En qué consiste?</strong> Haremos \"ingeniería inversa\". Analizaremos cómo se construyeron marcas icónicas (Apple, Nike, Twitter...) descomponiéndolas en sus arcos y rectas originales. Aprenderemos a ver los centros (O) y puntos de tangencia (T) ocultos.</li>\n<li><strong>Agrupamiento:</strong> Parejas.</li>\n<li><strong>Herramientas:</strong> Navegador web para consultar el muro de recursos de Padlet y vuestro estuche técnico (compás, escuadra y cartabón).</li>\n<li><strong>Entregable:</strong> Croquis analítico de un logotipo famoso.</li>\n</ul>\n<p><br /></p>\n<h2>Sesión 4: Proyecto Fase 1_ Ideación</h2>\n<p><strong></strong><br /></p>\n<ul>\n<li><strong>¿En qué consiste?</strong> Definición de la identidad. Debéis elegir el nombre de vuestra empresa y sus valores (¿sois una empresa tecnológica, ecológica, deportiva?). Crearemos un Moodboard de inspiración y elegiremos nuestra paleta cromática profesional.</li>\n<li><strong>Agrupamiento:</strong> Agencia (Pequeño grupo de 2-3 personas).</li>\n<li><strong>Herramientas: </strong>Canva o Genially.</li>\n<li><strong>Entregable:</strong> Nombre, Moodboard y selección de tipografías y paletas de color.</li>\n</ul>\n<p><br /></p>\n<h2>Sesiones 5-6: Proyecto Fase 2_ Contrucción técnica</h2>\n<p><strong></strong><br /></p>\n<ul>\n<li><strong>¿En qué consiste?</strong> Es el momento de la verdad: el trazado manual. Aplicando los casos de tangencia estudiados, dibujaréis vuestro logotipo con precisión milimétrica en una lámina técnica. Es fundamental que todos los trazados auxiliares sean visibles.</li>\n<li><strong>Agrupamiento:</strong> Agencia.</li>\n<li><strong>Herramientas: </strong>Lámina de dibujo, lápiz 2H y HB, compás, escuadra y cartabón.</li>\n<li><strong>Entregable:</strong> Lámina técnica finalizada, indicando centros y puntos de tangencia.</li>\n</ul>\n<p><br /></p>\n<h2>Sesión 7: Proyecto Fase 3_ Digitalización CAD</h2>\n<p><strong></strong><br /></p>\n<ul>\n<li><strong>¿En qué consiste? </strong>Saltamos al software profesional. Aprenderéis a usar LibreCAD para vectorizar vuestro diseño manual. La precisión digital os permitirá crear un archivo escalable que nunca pierde calidad.</li>\n<li><strong>Agrupamiento:</strong> Agencia.</li>\n<li><strong>Herramientas: </strong>Software LibreCAD (Consulta el \"Manual de errores comunes\" en el Lab si te atascas).</li>\n<li><strong>Entregable:</strong> Archivo vectorial del logotipo (.dxf o .pdf).</li>\n</ul>\n<p><br /></p>\n<h2>Sesión 8: Publicamos nuestro Manual de Identidad Visual</h2>\n<p><strong></strong><br /></p>\n<ul>\n<li><strong>¿En qué consiste?</strong> Montaje del Dossier final. Uniremos todo el proceso en un manual elegante que subiremos a Issuu para que sea \"hojeable\" por todo el mundo. Terminaremos con una sesión de \"crítica constructiva\" evaluando los proyectos de otras agencias.</li>\n<li><strong>Agrupamiento:</strong> Agencia (Producción) e Individual (Evaluación mediante la Diana).</li>\n<li><strong>Herramientas: </strong>Canva (maquetación) e Issuu (publicación digital).</li>\n<li><strong>Entregable:</strong> Enlace al Manual de Identidad Visual y registro de coevaluación.</li>\n</ul>\n<p><br /></p>\n</div>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moyq9ywj-1bbxco4b9</odePageId>
+      <odeBlockId>block-1778362143069-9ic6ed52l</odeBlockId>
+      <blockName>Cronograma</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moyq9ywj-1bbxco4b9</odePageId>
+          <odeBlockId>block-1778362143069-9ic6ed52l</odeBlockId>
+          <odeIdeviceId>idevice-1778362143058-rz7kguht8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Línea temporal proyecto 'Geometría con Identidad'.png" /></p>
+<p style="text-align: center;">Elaboración propia. <em>Cronograma de la SdA</em>. (<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" title="">CC BY-SA 4.0</a>)</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778362143058-rz7kguht8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Línea temporal proyecto 'Geometría con Identidad'.png\" /></p>\n<p style=\"text-align: center;\">Elaboración propia. <em>Cronograma de la SdA</em>. (<a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.es\" title=\"\">CC BY-SA 4.0</a>)</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778355722390-nrm03rqyb</odePageId>
+  <odeParentPageId>page-moyq9ywj-9cipekk6z</odeParentPageId>
+  <pageName>Creative Lab: Recursos y Ética Digital</pageName>
+  <odeNavStructureOrder>11</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Creative Lab: Recursos y Ética Digital</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778355722390-nrm03rqyb</odePageId>
+      <odeBlockId>block-1778365165034-nt6k5u9js</odeBlockId>
+      <blockName>Recursos y Tutoriales</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778355722390-nrm03rqyb</odePageId>
+          <odeBlockId>block-1778365165034-nt6k5u9js</odeBlockId>
+          <odeIdeviceId>idevice-1778365165030-0kk53sjbu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En el mundo profesional, <strong>un buen diseñador no es el que lo sabe todo, sino el que sabe dónde encontrar la solución</strong>. En este Creative Lab tenéis acceso directo a los recursos que vuestra agencia necesita para brillar.</p>
+<p>Aquí tenéis nuestro <strong>muro dinámico de recursos</strong>. Encontraréis desde cómo instalar LibreCAD hasta el "Manual de Errores Comunes" que os salvará de más de un atasco técnico. ¡Consultadlo antes de entrar en pánico!</p>
+<div class="padlet-embed" style="border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;">
+<p style="padding: 0; margin: 0;"><iframe width="100" height="608" style="width: 100%; height: 608px; display: block; padding: 0; margin: 0;" src="https://padlet.com/embed/8pvox4ir2gjxuf6m" frameborder="0" allow="camera;microphone;geolocation;display-capture;clipboard-write"></iframe></p>
+<div style="display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;"><a href="https://padlet.com?ref=embed" style="display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;" target="_blank" rel="noopener"><span aria-hidden="" style="color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;">Made with</span><img src="https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png" height="12" style="padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;" alt="Hecho con Padlet" /></a></div>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778365165030-0kk53sjbu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En el mundo profesional, <strong>un buen diseñador no es el que lo sabe todo, sino el que sabe dónde encontrar la solución</strong>. En este Creative Lab tenéis acceso directo a los recursos que vuestra agencia necesita para brillar.</p>\n<p>Aquí tenéis nuestro <strong>muro dinámico de recursos</strong>. Encontraréis desde cómo instalar LibreCAD hasta el \"Manual de Errores Comunes\" que os salvará de más de un atasco técnico. ¡Consultadlo antes de entrar en pánico!</p>\n<div class=\"padlet-embed\" style=\"border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;\">\n<p style=\"padding: 0; margin: 0;\"><iframe width=\"100\" height=\"608\" style=\"width: 100%; height: 608px; display: block; padding: 0; margin: 0;\" src=\"https://padlet.com/embed/8pvox4ir2gjxuf6m\" frameborder=\"0\" allow=\"camera;microphone;geolocation;display-capture;clipboard-write\"></iframe></p>\n<div style=\"display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;\"><a href=\"https://padlet.com?ref=embed\" style=\"display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;\" target=\"_blank\" rel=\"noopener\"><span aria-hidden=\"\" style=\"color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;\">Made with</span><img src=\"https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png\" height=\"12\" style=\"padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;\" alt=\"Hecho con Padlet\" /></a></div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778355722390-nrm03rqyb</odePageId>
+      <odeBlockId>block-1778365828429-uj7xbho5e</odeBlockId>
+      <blockName>Ética Digital: Diseñar con Responsabilidad</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778355722390-nrm03rqyb</odePageId>
+          <odeBlockId>block-1778365828429-uj7xbho5e</odeBlockId>
+          <odeIdeviceId>idevice-1778365828427-xifqzcf85</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Crear una marca no es solo diseñar un logotipo atractivo, es construir una Identidad Digital. Como profesionales, vuestra agencia debe ser ética y segura.</p>
+<p></p>
+<p>Por ello, procurad consultar y seguir el siguiente código del diseñador seguro:</p>
+<p><img src="{{context_path}}/content/resources/mceclip6.png" /></p>
+<p style="text-align: center;">Elaboración propia. <em title="">Diseña con seguridad tu Identidad Visual.</em> (<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">CC BY-NC-SA 4.0</a>)</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778365828427-xifqzcf85","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Crear una marca no es solo diseñar un logotipo atractivo, es construir una Identidad Digital. Como profesionales, vuestra agencia debe ser ética y segura.</p>\n<p></p>\n<p>Por ello, procurad consultar y seguir el siguiente código del diseñador seguro:</p>\n<p><img src=\"{{context_path}}/content/resources/mceclip6.png\" /></p>\n<p style=\"text-align: center;\">Elaboración propia. <em title=\"\">Diseña con seguridad tu Identidad Visual.</em> (<a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es\">CC BY-NC-SA 4.0</a>)</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778355809454-n0h2a12xh</odePageId>
+  <odeParentPageId>page-moyq9ywj-9cipekk6z</odeParentPageId>
+  <pageName>Quality Check: Evaluación y Feedback</pageName>
+  <odeNavStructureOrder>12</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Quality Check: Evaluación y Feedback</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778355809454-n0h2a12xh</odePageId>
+      <odeBlockId>block-1778366690656-bl23p1zmv</odeBlockId>
+      <blockName>Evaluación del Proceso (¿Cómo vamos?)</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778355809454-n0h2a12xh</odePageId>
+          <odeBlockId>block-1778366690656-bl23p1zmv</odeBlockId>
+          <odeIdeviceId>idevice-1778366690649-p7hjzkfzb</odeIdeviceId>
+          <odeIdeviceTypeName>checklist</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="listacotejo-IDevice"><div class="listacotejo-instructions CTJ-instructions"><p>Antes de dar por finalizada una fase, revisad este <strong>"Checklist de Calidad"</strong>. Os servirá para aseguraros de que no os habéis dejado ningún detalle técnico atrás:</p></div><div class="listacotejo-DataGame js-hidden">%E9%B0%E6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%D1%FD%E6%F7%F8%FD%B0%BE%B0%FB%F6%B0%A8%B0%FB%F6%F7%E4%FB%F1%F7%BF%A3%A5%A5%AA%A1%A4%A4%A4%AB%A2%A4%A6%AB%BF%E2%A5%FA%F8%E8%F9%F4%E8%F0%B0%BE%B0%E6%FB%E6%FE%F7%B0%A8%B0%D1%F3%E8%F3%B2%F6%F7%B2%E6%F3%FC%F5%F7%FC%F1%FB%F3%E1%B0%BE%B0%E1%E7%F0%E6%FB%E6%FE%F7%B0%A8%B0%B0%BE%B0%FE%F7%E4%F7%FE%E1%B0%A8%C9%E9%B0%E6%EB%E2%F7%B0%A8%B0%A0%B0%BE%B0%FC%FB%E4%F7%FE%B0%A8%B0%A2%B0%BE%B0%FB%E6%F7%FF%B0%A8%B0%DA%F7%B2%FE%FD%F1%F3%FE%FB%E8%F3%F6%FD%B2%F3%FE%B2%FF%F7%FC%FD%E1%B2%A1%B2%F7%F8%F7%FF%E2%FE%FD%E1%B2%F6%FB%E1%E6%FB%FC%E6%FD%E1%B2%F6%F7%B2%F7%FC%FE%F3%F1%F7%E1%B2%FD%B2%E6%F3%FC%F5%F7%FC%F1%FB%F3%E1%B2%F7%FC%B2%F7%FE%B2%F1%F7%FC%E6%E0%FD%BC%B0%BE%B0%E2%FD%FB%FC%E6%E1%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%B0%A0%B0%BE%B0%FC%FB%E4%F7%FE%B0%A8%B0%A2%B0%BE%B0%FB%E6%F7%FF%B0%A8%B0%DE%F3%E1%B2%F4%FD%E6%FD%F5%E0%F3%F4%7F%F3%E1%B2%E1%FD%FC%B2%FC%7F%E6%FB%F6%F3%E1%B2%EB%B2%F7%FE%B2%F7%FC%F1%E7%F3%F6%E0%F7%B2%E2%F7%E0%FF%FB%E6%F7%B2%E4%F7%E0%B2%F0%FB%F7%FC%B2%F7%FE%B2%F7%FE%F7%FF%F7%FC%E6%FD%B2%F5%F7%FD%FF%7B%E6%E0%FB%F1%FD%BC%B0%BE%B0%E2%FD%FB%FC%E6%E1%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%B0%A0%B0%BE%B0%FC%FB%E4%F7%FE%B0%A8%B0%A2%B0%BE%B0%FB%E6%F7%FF%B0%A8%B0%DA%F7%B2%E7%E1%F3%F6%FD%B2%AE%F0%B2%F6%F3%E6%F3%BF%E2%F3%E6%FA%BF%E6%FD%BF%FC%FD%F6%F7%AF%CE%B0%A3%A2%BE%A0%BE%A2%CE%B0%B2%F6%F3%E6%F3%BF%FB%FC%F6%F7%EA%BF%FB%FC%BF%FC%FD%F6%F7%AF%CE%B0%A3%A1%CE%B0%AC%D1%F3%FC%E4%F3%AE%BD%F0%AC%B2%E2%F3%E0%F3%B2%E6%E0%F3%E8%F3%E0%B2%E1%FD%F0%E0%F7%B2%FE%F3%B2%F4%FD%E6%FD%B2%FE%F3%E1%B2%FE%7F%FC%F7%F3%E1%B2%F5%F7%FD%FF%7B%E6%E0%FB%F1%F3%E1%B2%BA%E0%F7%F1%E6%F3%E1%B2%EB%B2%F3%E0%F1%FD%E1%BB%B2%E3%E7%F7%B2%FA%F7%B2%F6%F7%E6%F7%F1%E6%F3%F6%FD%BC%B0%BE%B0%E2%FD%FB%FC%E6%E1%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%B0%A0%B0%BE%B0%FC%FB%E4%F7%FE%B0%A8%B0%A2%B0%BE%B0%FB%E6%F7%FF%B0%A8%B0%DA%F7%B2%FB%F6%F7%FC%E6%FB%F4%FB%F1%F3%F6%FD%B2%E4%FB%E1%E7%F3%FE%FF%F7%FC%E6%F7%B2%F6a%FC%F6%F7%B2%E1%F7%B2%E2%E0%FD%F6%E7%F1%F7%B2%F7%FE%B2%CE%B0%E2%E7%FC%E6%FD%B2%F6%F7%B2%E7%FC%FBa%FC%CE%B0%B2%BA%E6%F3%FC%F5%F7%FC%F1%FB%F3%BB%B2%F7%FC%E6%E0%F7%B2%FE%F3%E1%B2%F4%FD%E0%FF%F3%E1%BC%B0%BE%B0%E2%FD%FB%FC%E6%E1%B0%A8%B0%B0%EF%CF%BE%B0%FA%F3%E1%DE%FD%F5%FD%B0%A8%F4%F3%FE%E1%F7%BE%B0%E7%E0%FE%DE%FD%F5%FD%B0%A8%B0%B0%BE%B0%FA%F3%E1%D1%FD%FF%FF%E7%FC%FB%E6%EB%B0%A8%F4%F3%FE%E1%F7%BE%B0%E7%E0%FE%D1%FD%FF%FF%E7%FC%FB%E6%EB%B0%A8%B0%B0%BE%B0%FA%F3%E1%D6%F7%F1%FD%E0%F3%E6%FB%E4%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%E7%E0%FE%D6%F7%F1%FD%E0%F3%E6%FB%E4%F7%B0%A8%B0%B0%BE%B0%E1%F3%E4%F7%D6%F3%E6%F3%B0%A8%E6%E0%E7%F7%BE%B0%E7%E1%F7%E0%D6%F3%E6%F3%B0%A8%E6%E0%E7%F7%BE%B0%F4%FD%FD%E6%F7%E0%B0%A8%B0%D7%E1%E6%F3%B2%AE%F3%B2%FA%E0%F7%F4%AF%FA%E6%E6%E2%E1%A8%BD%BD%F7%E1%BC%E5%FB%F9%FB%E2%F7%F6%FB%F3%BC%FD%E0%F5%BD%E5%FB%F9%FB%BD%DE%FB%E1%E6%F3%CD%F6%F7%CD%F1%FD%FF%E2%E0%FD%F0%F3%F1%FB%B7%D1%A1%B7%D0%A1%FC%AC%FE%FB%E1%E6%F3%B2%F6%F7%B2%F1%FD%E6%F7%F8%FD%AE%BD%F3%AC%B2%E1%F7%B2%F7%FC%F1%E7%F7%FC%E6%E0%F3%B2%F0%F3%F8%FD%B2%E7%FC%F3%B2%FE%FB%F1%F7%FC%F1%FB%F3%AE%BD%F0%E0%AC%AE%F3%B2%FA%E0%F7%F4%AF%FA%E6%E6%E2%A8%BD%BD%F1%E0%F7%F3%E6%FB%E4%F7%F1%FD%FF%FF%FD%FC%E1%BC%FD%E0%F5%BD%FE%FB%F1%F7%FC%E1%F7%E1%BD%F0%EB%BF%E1%F3%BD%A6%BC%A2%AC%D1%E0%F7%F3%E6%FB%E4%F7%B2%D1%FD%FF%FF%FD%FC%E1%B2%C0%F7%F1%FD%FC%FD%F1%FB%FF%FB%F7%FC%E6%FD%BF%D1%FD%FF%E2%F3%E0%E6%FB%E0%B2%FB%F5%E7%F3%FE%B2%A6%BC%A2%B2%DB%FC%E6%F7%E0%FC%F3%E6%FB%FD%FC%F3%FE%B2%DE%FB%F1%F7%FC%E1%F7%AE%BD%F3%AC%B0%BE%B0%E7%E1%F7%C1%F1%FD%E0%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%FF%E1%F5%E1%B0%A8%E9%B0%FF%E1%F5%D1%FD%FF%E2%FE%FB%E6%B0%A8%B0%D1%FD%FF%E2%FE%F7%E6%F3%F6%F3%E1%B0%BE%B0%FF%E1%F5%D6%FD%FC%F7%B0%A8%B0%DA%F7%F1%FA%FD%B0%BE%B0%FF%E1%F5%DB%FC%C2%E0%FD%F5%E0%F7%E1%E1%B0%A8%B0%D7%FC%B2%E2%E0%FD%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%C7%FC%E0%F7%F3%FE%FB%E8%F7%F6%B0%A8%B0%C1%FB%FC%B2%F1%FD%FF%E2%FE%F7%E6%F3%E0%B0%BE%B0%FF%E1%F5%E6%F3%E1%F9%DC%E7%FF%F0%F7%E0%B0%A8%B0%DCh%FF%F7%E0%FD%B2%F6%F7%B2%E6%F3%E0%F7%F3%E1%B0%BE%B0%FF%E1%F5%DC%F3%FF%F7%B0%A8%B0%DC%FD%FF%F0%E0%F7%B0%BE%B0%FF%E1%F5%D6%F3%E6%F7%B0%A8%B0%D4%F7%F1%FA%F3%B0%BE%B0%FF%E1%F5%C1%F3%E4%F7%B0%A8%B0%D6%F7%E1%F1%F3%E0%F5%F3%E0%B0%BE%B0%FF%E1%F5%DE%FB%E1%E6%B0%A8%B0%FE%FB%E1%E6%F3%CD%F6%F7%CD%F1%FD%E6%F7%F8%FD%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%C5%F7%FB%F5%FA%E6%B0%A8%B0%C2%F7%E1%FD%B0%BE%B0%FF%E1%F5%C2%FD%FB%FC%E6%E1%B0%A8%B0%E2%E7%FC%E6%FD%E1%B0%BE%B0%FF%E1%F5%C2%FD%FB%FC%E6%B0%A8%B0%E2%E7%FC%E6%FD%B0%BE%B0%FF%E1%F5%C0%F7%F0%FD%FD%E6%B0%A8%B0%C0%F7%FB%FC%FB%F1%FB%F3%E0%B0%BE%B0%FF%E1%F5%D6%F7%FE%F7%E6%F7%B0%A8%B0-%C1%F7%F5%E7%E0%FD%B2%E3%E7%F7%B2%F6%F7%E1%F7%F3%B2%F0%FD%E0%E0%F3%E0%B2%E6%FD%F6%FD%E1%B2%FE%FD%E1%B2%F1%F3%FF%E2%FD%E1%B2%F6%F7%FE%B2%F4%FD%E0%FF%E7%FE%F3%E0%FB%FD%AD%B0%EF%EF</div><div class="listacotejo-bns js-hidden">Navegador incompatible</div></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-1778355809454-n0h2a12xh</odePageId>
+          <odeBlockId>block-1778366690656-bl23p1zmv</odeBlockId>
+          <odeIdeviceId>idevice-1778367875958-e1ju8gndh</odeIdeviceId>
+          <odeIdeviceTypeName>checklist</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="listacotejo-IDevice"><div class="listacotejo-DataGame js-hidden">%E9%B0%E6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%D1%FD%E6%F7%F8%FD%B0%BE%B0%FB%F6%B0%A8%B0%FB%F6%F7%E4%FB%F1%F7%BF%A3%A5%A5%AA%A1%A4%A5%AA%A5%A7%AB%A7%AA%BF%F7%A3%F8%E7%AA%F5%FC%F6%FA%B0%BE%B0%E6%FB%E6%FE%F7%B0%A8%B0%D3%FC%F3%E6%FD%FF%7F%F3%B2%F6%F7%B2%E7%FC%B2%FE%FD%F5%FD%B0%BE%B0%E1%E7%F0%E6%FB%E6%FE%F7%B0%A8%B0%B0%BE%B0%FE%F7%E4%F7%FE%E1%B0%A8%C9%E9%B0%E6%EB%E2%F7%B0%A8%B0%A0%B0%BE%B0%FC%FB%E4%F7%FE%B0%A8%B0%A2%B0%BE%B0%FB%E6%F7%FF%B0%A8%B0%DA%F7%B2%E1%F7%FE%F7%F1%F1%FB%FD%FC%F3%F6%FD%B2%E7%FC%B2%FE%FD%F5%FD%E6%FB%E2%FD%B2%F4%F3%FF%FD%E1%FD%B2%EB%B2%FA%F7%B2%FB%F6%F7%FC%E6%FB%F4%FB%F1%F3%F6%FD%B2%FE%FD%E1%B2%F1%F3%E1%FD%E1%B2%F6%F7%B2%E6%F3%FC%F5%F7%FC%F1%FB%F3%B2%E3%E7%F7%B2%FE%FD%B2%F1%FD%FF%E2%FD%FC%F7%FC%BC%B0%BE%B0%E2%FD%FB%FC%E6%E1%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%B0%A0%B0%BE%B0%FC%FB%E4%F7%FE%B0%A8%B0%A2%B0%BE%B0%FB%E6%F7%FF%B0%A8%B0%D7%FC%B2%FF%FB%B2%F3%FCs%FE%FB%E1%FB%E1%B2%FF%F3%FC%E7%F3%FE%BE%B2%FA%F7%B2%FF%F3%E0%F1%F3%F6%FD%B2%F1%FD%FC%B2%E2%E0%F7%F1%FB%E1%FBa%FC%B2%FE%FD%E1%B2%F1%F7%FC%E6%E0%FD%E1%B2%BA%DD%BB%B2%F6%F7%B2%E6%FD%F6%FD%E1%B2%FE%FD%E1%B2%F3%E0%F1%FD%E1%BC%B0%BE%B0%E2%FD%FB%FC%E6%E1%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%B0%A0%B0%BE%B0%FC%FB%E4%F7%FE%B0%A8%B0%A2%B0%BE%B0%FB%E6%F7%FF%B0%A8%B0%DA%F7%B2%E1%F7c%F3%FE%F3%F6%FD%B2%F1%FD%E0%E0%F7%F1%E6%F3%FF%F7%FC%E6%F7%B2%FE%FD%E1%B2%E2%E7%FC%E6%FD%E1%B2%F6%F7%B2%E6%F3%FC%F5%F7%FC%F1%FB%F3%B2%BA%C6%BB%B2%F7%FC%B2%F1%F3%F6%F3%B2%F7%FC%FE%F3%F1%F7%BC%B0%BE%B0%E2%FD%FB%FC%E6%E1%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%B0%A0%B0%BE%B0%FC%FB%E4%F7%FE%B0%A8%B0%A2%B0%BE%B0%FB%E6%F7%FF%B0%A8%B0%D7%FE%B2%E6%E0%F3%E8%FD%B2%FF%F3%FC%E7%F3%FE%B2%F7%E1%B2%FE%FB%FF%E2%FB%FD%B2%EB%B2%E2%F7%E0%FF%FB%E6%F7%B2%F6%FB%F4%F7%E0%F7%FC%F1%FB%F3%E0%B2%FE%F3%E1%B2%FE%7F%FC%F7%F3%E1%B2%F6%F7%FE%B2%FE%FD%F5%FD%B2%F6%F7%B2%FE%F3%E1%B2%FE%7F%FC%F7%F3%E1%B2%F6%F7%B2%F1%FD%FC%E1%E6%E0%E7%F1%F1%FBa%FC%BC%B0%BE%B0%E2%FD%FB%FC%E6%E1%B0%A8%B0%B0%EF%CF%BE%B0%FA%F3%E1%DE%FD%F5%FD%B0%A8%F4%F3%FE%E1%F7%BE%B0%E7%E0%FE%DE%FD%F5%FD%B0%A8%B0%B0%BE%B0%FA%F3%E1%D1%FD%FF%FF%E7%FC%FB%E6%EB%B0%A8%F4%F3%FE%E1%F7%BE%B0%E7%E0%FE%D1%FD%FF%FF%E7%FC%FB%E6%EB%B0%A8%B0%B0%BE%B0%FA%F3%E1%D6%F7%F1%FD%E0%F3%E6%FB%E4%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%E7%E0%FE%D6%F7%F1%FD%E0%F3%E6%FB%E4%F7%B0%A8%B0%B0%BE%B0%E1%F3%E4%F7%D6%F3%E6%F3%B0%A8%E6%E0%E7%F7%BE%B0%E7%E1%F7%E0%D6%F3%E6%F3%B0%A8%E6%E0%E7%F7%BE%B0%F4%FD%FD%E6%F7%E0%B0%A8%B0%D7%E1%E6%F3%B2%AE%F3%B2%FA%E0%F7%F4%AF%FA%E6%E6%E2%E1%A8%BD%BD%F7%E1%BC%E5%FB%F9%FB%E2%F7%F6%FB%F3%BC%FD%E0%F5%BD%E5%FB%F9%FB%BD%DE%FB%E1%E6%F3%CD%F6%F7%CD%F1%FD%FF%E2%E0%FD%F0%F3%F1%FB%B7%D1%A1%B7%D0%A1%FC%AC%FE%FB%E1%E6%F3%B2%F6%F7%B2%F1%FD%E6%F7%F8%FD%AE%BD%F3%AC%B2%E1%F7%B2%F7%FC%F1%E7%F7%FC%E6%E0%F3%B2%F0%F3%F8%FD%B2%E7%FC%F3%B2%FE%FB%F1%F7%FC%F1%FB%F3%AE%BD%F0%E0%AC%AE%F3%B2%FA%E0%F7%F4%AF%FA%E6%E6%E2%A8%BD%BD%F1%E0%F7%F3%E6%FB%E4%F7%F1%FD%FF%FF%FD%FC%E1%BC%FD%E0%F5%BD%FE%FB%F1%F7%FC%E1%F7%E1%BD%F0%EB%BF%E1%F3%BD%A6%BC%A2%AC%D1%E0%F7%F3%E6%FB%E4%F7%B2%D1%FD%FF%FF%FD%FC%E1%B2%C0%F7%F1%FD%FC%FD%F1%FB%FF%FB%F7%FC%E6%FD%BF%D1%FD%FF%E2%F3%E0%E6%FB%E0%B2%FB%F5%E7%F3%FE%B2%A6%BC%A2%B2%DB%FC%E6%F7%E0%FC%F3%E6%FB%FD%FC%F3%FE%B2%DE%FB%F1%F7%FC%E1%F7%AE%BD%F3%AC%B0%BE%B0%E7%E1%F7%C1%F1%FD%E0%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%FF%E1%F5%E1%B0%A8%E9%B0%FF%E1%F5%D1%FD%FF%E2%FE%FB%E6%B0%A8%B0%C0%F7%F3%FE%FB%E8%F3%F6%FD%B0%BE%B0%FF%E1%F5%D6%FD%FC%F7%B0%A8%B0%C0%F7%F3%FE%FB%E8%F3%F6%FD%B0%BE%B0%FF%E1%F5%DB%FC%C2%E0%FD%F5%E0%F7%E1%E1%B0%A8%B0%D7%FC%B2%E2%E0%FD%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%C7%FC%E0%F7%F3%FE%FB%E8%F7%F6%B0%A8%B0%DC%FD%B2%E0%F7%F3%FE%FB%E8%F3%F6%FD%B0%BE%B0%FF%E1%F5%E6%F3%E1%F9%DC%E7%FF%F0%F7%E0%B0%A8%B0%DCh%FF%F7%E0%FD%B2%F6%F7%B2%E6%F3%E0%F7%F3%E1%B0%BE%B0%FF%E1%F5%DC%F3%FF%F7%B0%A8%B0%DC%FD%FF%F0%E0%F7%B0%BE%B0%FF%E1%F5%D6%F3%E6%F7%B0%A8%B0%D4%F7%F1%FA%F3%B0%BE%B0%FF%E1%F5%C1%F3%E4%F7%B0%A8%B0%D6%F7%E1%F1%F3%E0%F5%F3%E0%B0%BE%B0%FF%E1%F5%DE%FB%E1%E6%B0%A8%B0%FE%FB%E1%E6%F3%CD%F6%F7%CD%F1%FD%E6%F7%F8%FD%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%C5%F7%FB%F5%FA%E6%B0%A8%B0%C2%F7%E1%FD%B0%BE%B0%FF%E1%F5%C2%FD%FB%FC%E6%E1%B0%A8%B0%E2%E7%FC%E6%FD%E1%B0%BE%B0%FF%E1%F5%C2%FD%FB%FC%E6%B0%A8%B0%E2%E7%FC%E6%FD%B0%BE%B0%FF%E1%F5%C0%F7%F0%FD%FD%E6%B0%A8%B0%C0%F7%FB%FC%FB%F1%FB%F3%E0%B0%BE%B0%FF%E1%F5%D6%F7%FE%F7%E6%F7%B0%A8%B0-%C1%F7%F5%E7%E0%FD%B2%E3%E7%F7%B2%F6%F7%E1%F7%F3%B2%F0%FD%E0%E0%F3%E0%B2%E6%FD%F6%FD%E1%B2%FE%FD%E1%B2%F1%F3%FF%E2%FD%E1%B2%F6%F7%FE%B2%F4%FD%E0%FF%E7%FE%F3%E0%FB%FD%AD%B0%EF%EF</div><div class="listacotejo-bns js-hidden">Navegador incompatible</div></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-1778355809454-n0h2a12xh</odePageId>
+          <odeBlockId>block-1778366690656-bl23p1zmv</odeBlockId>
+          <odeIdeviceId>idevice-1778368035181-1m31h7iug</odeIdeviceId>
+          <odeIdeviceTypeName>checklist</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="listacotejo-IDevice"><div class="listacotejo-DataGame js-hidden">%E9%B0%E6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%D1%FD%E6%F7%F8%FD%B0%BE%B0%FB%F6%B0%A8%B0%FB%F6%F7%E4%FB%F1%F7%BF%A3%A5%A5%AA%A1%A4%AA%A2%A1%A7%A3%AA%A3%BF%A3%FF%A1%A3%FA%A5%FB%E7%F5%B0%BE%B0%E6%FB%E6%FE%F7%B0%A8%B0%C2%E0%FD%EB%F7%F1%E6%FD%A8%B2%DB%F6%F7%F3%F1%FBa%FC%B2%EB%B2%F1%FD%FC%E1%E6%E0%E7%F1%F1%FBa%FC%B2%E6%7B%F1%FC%FB%F1%F3%B0%BE%B0%E1%E7%F0%E6%FB%E6%FE%F7%B0%A8%B0%B0%BE%B0%FE%F7%E4%F7%FE%E1%B0%A8%C9%E9%B0%E6%EB%E2%F7%B0%A8%B0%A0%B0%BE%B0%FC%FB%E4%F7%FE%B0%A8%B0%A2%B0%BE%B0%FB%E6%F7%FF%B0%A8%B0%D7%FE%B2%FC%FD%FF%F0%E0%F7%B2%F6%F7%B2%FE%F3%B2%FF%F3%E0%F1%F3%B2%F7%E1%B2%FD%E0%FB%F5%FB%FC%F3%FE%B2%EB%B2%F1%FD%FA%F7%E0%F7%FC%E6%F7%B2%F1%FD%FC%B2%F7%FE%B2%E1%F7%F1%E6%FD%E0%B2%F7%FE%F7%F5%FB%F6%FD%BC%B0%BE%B0%E2%FD%FB%FC%E6%E1%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%B0%A0%B0%BE%B0%FC%FB%E4%F7%FE%B0%A8%B0%A2%B0%BE%B0%FB%E6%F7%FF%B0%A8%B0%D7%FE%B2%FF%FD%FD%F6%F0%FD%F3%E0%F6%B2%FB%FC%F1%FE%E7%EB%F7%B2%FB%FFs%F5%F7%FC%F7%E1%BE%B2%E6%F7%EA%E6%E7%E0%F3%E1%B2%EB%B2%F1%FD%FC%F1%F7%E2%E6%FD%E1%B2%E3%E7%F7%B2%F6%F7%F4%FB%FC%F7%FC%B2%FE%F3%B2%CE%B0%E2%F7%E0%E1%FD%FC%F3%FE%FB%F6%F3%F6%CE%B0%B2%F6%F7%B2%FF%FB%B2%F7%FF%E2%E0%F7%E1%F3%BC%B0%BE%B0%E2%FD%FB%FC%E6%E1%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%B0%A0%B0%BE%B0%FC%FB%E4%F7%FE%B0%A8%B0%A2%B0%BE%B0%FB%E6%F7%FF%B0%A8%B0%DA%F7%B2%E1%F7%FE%F7%F1%F1%FB%FD%FC%F3%F6%FD%B2%E7%FC%F3%B2%E2%F3%FE%F7%E6%F3%B2%F6%F7%B2%F3%FE%B2%FF%F7%FC%FD%E1%B2%A1%B2%F1%FD%FE%FD%E0%F7%E1%B2%F1%FD%FA%F7%E0%F7%FC%E6%F7%E1%B2%F1%FD%FC%B2%FE%FD%B2%E3%E7%F7%B2%FF%FB%B2%FF%F3%E0%F1%F3%B2%E3%E7%FB%F7%E0%F7%B2%E6%E0%F3%FC%E1%FF%FB%E6%FB%E0%BC%B0%BE%B0%E2%FD%FB%FC%E6%E1%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%B0%A0%B0%BE%B0%FC%FB%E4%F7%FE%B0%A8%B0%A2%B0%BE%B0%FB%E6%F7%FF%B0%A8%B0%AE%F0%B2%F6%F3%E6%F3%BF%E2%F3%E6%FA%BF%E6%FD%BF%FC%FD%F6%F7%AF%CE%B0%A3%AB%BE%A3%BE%A2%CE%B0%B2%F6%F3%E6%F3%BF%FB%FC%F6%F7%EA%BF%FB%FC%BF%FC%FD%F6%F7%AF%CE%B0%A6%CE%B0%AC%C2%E0%F7%F1%FB%E1%FBa%FC%A8%AE%BD%F0%AC%B2%C6%FD%F6%FD%E1%B2%FE%FD%E1%B2%F7%FC%FE%F3%F1%F7%E1%B2%F7%FC%E6%E0%F7%B2%F3%E0%F1%FD%E1%B2%EB%B2%E0%F7%F1%E6%F3%E1%B2%E1%FD%FC%B2%E1%E7%F3%E4%F7%E1%BE%B2%E1%FB%FC%B2%CE%B0%F7%E1%F1%F3%FE%FD%FC%F7%E1%CE%B0%B2%FC%FB%B2%E1%F3%FE%E6%FD%E1%BC%B0%BE%B0%E2%FD%FB%FC%E6%E1%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%B0%A0%B0%BE%B0%FC%FB%E4%F7%FE%B0%A8%B0%A2%B0%BE%B0%FB%E6%F7%FF%B0%A8%B0%AE%F0%B2%F6%F3%E6%F3%BF%E2%F3%E6%FA%BF%E6%FD%BF%FC%FD%F6%F7%AF%CE%B0%A3%AB%BE%A0%BE%A2%CE%B0%B2%F6%F3%E6%F3%BF%FB%FC%F6%F7%EA%BF%FB%FC%BF%FC%FD%F6%F7%AF%CE%B0%A6%CE%B0%AC%C2%E0%FD%F1%F7%F6%FB%FF%FB%F7%FC%E6%FD%A8%AE%BD%F0%AC%B4%FC%F0%E1%E2%A9%FE%F3%E1%B2%FE%7F%FC%F7%F3%E1%B2%F3%E7%EA%FB%FE%FB%F3%E0%F7%E1%B2%E1%FD%FC%B2%E4%FB%E1%FB%F0%FE%F7%E1%B2%BA3%FC%FD%B2%FE%F3%E1%B2%F0%FD%E0%E0%F7%E1%BE%B2%F6%F7%FF%E7%F7%E1%E6%E0%F3%FC%B2%E6%E7%B2%E6%E0%F3%F0%F3%F8%FD%B3%BB%BC%B0%BE%B0%E2%FD%FB%FC%E6%E1%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%B0%A0%B0%BE%B0%FC%FB%E4%F7%FE%B0%A8%B0%A2%B0%BE%B0%FB%E6%F7%FF%B0%A8%B0%AE%F0%B2%F6%F3%E6%F3%BF%E2%F3%E6%FA%BF%E6%FD%BF%FC%FD%F6%F7%AF%CE%B0%A3%AB%BE%A1%BE%A2%CE%B0%B2%F6%F3%E6%F3%BF%FB%FC%F6%F7%EA%BF%FB%FC%BF%FC%FD%F6%F7%AF%CE%B0%A6%CE%B0%B2%E1%E6%EB%FE%F7%AF%CE%B0%F4%FD%FC%E6%BF%F4%F3%FF%FB%FE%EB%A8%B2%B4%E3%E7%FD%E6%A9%D5%FD%FD%F5%FE%F7%B2%C1%F3%FC%E1%B2%C6%F7%EA%E6%B4%E3%E7%FD%E6%A9%BE%B2%E1%F3%FC%E1%BF%E1%F7%E0%FB%F4%B2%B3%FB%FF%E2%FD%E0%E6%F3%FC%E6%A9%B2%FE%FB%FC%F7%BF%FA%F7%FB%F5%FA%E6%A8%B2%A3%BC%A3%A7%B2%B3%FB%FF%E2%FD%E0%E6%F3%FC%E6%A9%B2%FF%F3%E0%F5%FB%FC%BF%E6%FD%E2%A8%B2%A2%E2%EA%B2%B3%FB%FF%E2%FD%E0%E6%F3%FC%E6%A9%CE%B0%AC%DC%FD%FF%F7%FC%F1%FE%F3%E6%E7%E0%F3%A8%AE%BD%F0%AC%B2%C6%FD%F6%FD%E1%B2%FE%FD%E1%B2%F1%F7%FC%E6%E0%FD%E1%B2%F7%E1%E6s%FC%B2%FC%FD%FF%F0%E0%F3%F6%FD%E1%B2%BA%DD%BB%EB%B2%FE%FD%E1%B2%E2%E7%FC%E6%FD%E1%B2%F6%F7%B2%E6%F3%FC%F5%F7%FC%F1%FB%F3%B2%BA%C6%BB%BC%B0%BE%B0%E2%FD%FB%FC%E6%E1%B0%A8%B0%B0%EF%CF%BE%B0%FA%F3%E1%DE%FD%F5%FD%B0%A8%F4%F3%FE%E1%F7%BE%B0%E7%E0%FE%DE%FD%F5%FD%B0%A8%B0%B0%BE%B0%FA%F3%E1%D1%FD%FF%FF%E7%FC%FB%E6%EB%B0%A8%F4%F3%FE%E1%F7%BE%B0%E7%E0%FE%D1%FD%FF%FF%E7%FC%FB%E6%EB%B0%A8%B0%B0%BE%B0%FA%F3%E1%D6%F7%F1%FD%E0%F3%E6%FB%E4%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%E7%E0%FE%D6%F7%F1%FD%E0%F3%E6%FB%E4%F7%B0%A8%B0%B0%BE%B0%E1%F3%E4%F7%D6%F3%E6%F3%B0%A8%E6%E0%E7%F7%BE%B0%E7%E1%F7%E0%D6%F3%E6%F3%B0%A8%E6%E0%E7%F7%BE%B0%F4%FD%FD%E6%F7%E0%B0%A8%B0%D7%E1%E6%F3%B2%AE%F3%B2%FA%E0%F7%F4%AF%FA%E6%E6%E2%E1%A8%BD%BD%F7%E1%BC%E5%FB%F9%FB%E2%F7%F6%FB%F3%BC%FD%E0%F5%BD%E5%FB%F9%FB%BD%DE%FB%E1%E6%F3%CD%F6%F7%CD%F1%FD%FF%E2%E0%FD%F0%F3%F1%FB%B7%D1%A1%B7%D0%A1%FC%AC%FE%FB%E1%E6%F3%B2%F6%F7%B2%F1%FD%E6%F7%F8%FD%AE%BD%F3%AC%B2%E1%F7%B2%F7%FC%F1%E7%F7%FC%E6%E0%F3%B2%F0%F3%F8%FD%B2%E7%FC%F3%B2%FE%FB%F1%F7%FC%F1%FB%F3%AE%BD%F0%E0%AC%AE%F3%B2%FA%E0%F7%F4%AF%FA%E6%E6%E2%A8%BD%BD%F1%E0%F7%F3%E6%FB%E4%F7%F1%FD%FF%FF%FD%FC%E1%BC%FD%E0%F5%BD%FE%FB%F1%F7%FC%E1%F7%E1%BD%F0%EB%BF%E1%F3%BD%A6%BC%A2%AC%D1%E0%F7%F3%E6%FB%E4%F7%B2%D1%FD%FF%FF%FD%FC%E1%B2%C0%F7%F1%FD%FC%FD%F1%FB%FF%FB%F7%FC%E6%FD%BF%D1%FD%FF%E2%F3%E0%E6%FB%E0%B2%FB%F5%E7%F3%FE%B2%A6%BC%A2%B2%DB%FC%E6%F7%E0%FC%F3%E6%FB%FD%FC%F3%FE%B2%DE%FB%F1%F7%FC%E1%F7%AE%BD%F3%AC%B0%BE%B0%E7%E1%F7%C1%F1%FD%E0%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%FF%E1%F5%E1%B0%A8%E9%B0%FF%E1%F5%D1%FD%FF%E2%FE%FB%E6%B0%A8%B0%D1%FD%FF%E2%FE%F7%E6%F3%F6%F3%E1%B0%BE%B0%FF%E1%F5%D6%FD%FC%F7%B0%A8%B0%DA%F7%F1%FA%FD%B0%BE%B0%FF%E1%F5%DB%FC%C2%E0%FD%F5%E0%F7%E1%E1%B0%A8%B0%D7%FC%B2%E2%E0%FD%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%C7%FC%E0%F7%F3%FE%FB%E8%F7%F6%B0%A8%B0%C1%FB%FC%B2%F1%FD%FF%E2%FE%F7%E6%F3%E0%B0%BE%B0%FF%E1%F5%E6%F3%E1%F9%DC%E7%FF%F0%F7%E0%B0%A8%B0%DCh%FF%F7%E0%FD%B2%F6%F7%B2%E6%F3%E0%F7%F3%E1%B0%BE%B0%FF%E1%F5%DC%F3%FF%F7%B0%A8%B0%DC%FD%FF%F0%E0%F7%B0%BE%B0%FF%E1%F5%D6%F3%E6%F7%B0%A8%B0%D4%F7%F1%FA%F3%B0%BE%B0%FF%E1%F5%C1%F3%E4%F7%B0%A8%B0%D6%F7%E1%F1%F3%E0%F5%F3%E0%B0%BE%B0%FF%E1%F5%DE%FB%E1%E6%B0%A8%B0%FE%FB%E1%E6%F3%CD%F6%F7%CD%F1%FD%E6%F7%F8%FD%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%C5%F7%FB%F5%FA%E6%B0%A8%B0%C2%F7%E1%FD%B0%BE%B0%FF%E1%F5%C2%FD%FB%FC%E6%E1%B0%A8%B0%E2%E7%FC%E6%FD%E1%B0%BE%B0%FF%E1%F5%C2%FD%FB%FC%E6%B0%A8%B0%E2%E7%FC%E6%FD%B0%BE%B0%FF%E1%F5%C0%F7%F0%FD%FD%E6%B0%A8%B0%C0%F7%FB%FC%FB%F1%FB%F3%E0%B0%BE%B0%FF%E1%F5%D6%F7%FE%F7%E6%F7%B0%A8%B0-%C1%F7%F5%E7%E0%FD%B2%E3%E7%F7%B2%F6%F7%E1%F7%F3%B2%F0%FD%E0%E0%F3%E0%B2%E6%FD%F6%FD%E1%B2%FE%FD%E1%B2%F1%F3%FF%E2%FD%E1%B2%F6%F7%FE%B2%F4%FD%E0%FF%E7%FE%F3%E0%FB%FD%AD%B0%EF%EF</div><div class="listacotejo-bns js-hidden">Navegador incompatible</div></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>2</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778369214241-uzf9ef9uv</odePageId>
+  <odeParentPageId>page-1778355809454-n0h2a12xh</odeParentPageId>
+  <pageName>Evaluación Manual de Identidad Visual</pageName>
+  <odeNavStructureOrder>12</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación Manual de Identidad Visual</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Evaluación Manual de Identidad Visual</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778369214241-uzf9ef9uv</odePageId>
+      <odeBlockId>block-1778368470325-zh8nsekey</odeBlockId>
+      <blockName>Rúbrica del Manual de Identidad Visual</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778369214241-uzf9ef9uv</odePageId>
+          <odeBlockId>block-1778368470325-zh8nsekey</odeBlockId>
+          <odeIdeviceId>idevice-1778368470324-qchgwspxa</odeIdeviceId>
+          <odeIdeviceTypeName>rubric</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="rubric-IDevice"><div class="exe-rubrics-instructions gameQP-instructions"><p>Esta es la herramienta principal que utilizaré para valorar vuestro Dossier Final. Consultadla mientras diseñáis:</p></div><div class="rubric"><div class="exe-rubrics-DataGame js-hidden">%7B%22typeGame%22%3A%22Rubric%22%2C%22version%22%3A2%2C%22id%22%3A%22idevice-1778368470324-qchgwspxa%22%2C%22table%22%3A%7B%22title%22%3A%22R%FAbrica%20Manual%20de%20Identidad%20Visual%22%2C%22categories%22%3A%5B%22Calidad%20T%E9cnica%22%2C%22Uso%20de%20herramientas%20CAD%22%2C%22Manual%20de%20identidad%20visual%22%5D%2C%22scores%22%3A%5B%22Excelente%22%2C%22Bien%22%2C%22Insuficiente%22%2C%22Suficiente%22%5D%2C%22descriptions%22%3A%5B%5B%7B%22weight%22%3A%224%22%2C%22text%22%3A%22Trazado%20impecable%3A%20centros%20y%20puntos%20T%20exactos%20y%20se%F1alizados.%22%7D%2C%7B%22weight%22%3A%222%2C50%22%2C%22text%22%3A%22Trazado%20preciso%20pero%20falta%20alguna%20se%F1alizaci%F3n%20t%E9cnica.%22%7D%2C%7B%22weight%22%3A%222%22%2C%22text%22%3A%22Errores%20leves%20de%20precisi%F3n%20en%20los%20enlaces.%22%7D%2C%7B%22weight%22%3A%221.5%22%2C%22text%22%3A%22Trazado%20impreciso%20o%20incompleto.%22%7D%5D%2C%5B%7B%22weight%22%3A%223%22%2C%22text%22%3A%22Domina%20LibreCAD%20y%20Canva%20integrando%20ambos%20sin%20fallos%20de%20formato.%22%7D%2C%7B%22weight%22%3A%222%2C25%22%2C%22text%22%3A%22Uso%20correcto%20de%20herramientas%20con%20alg%FAn%20fallo%20menor%20de%20exportaci%F3n.%22%7D%2C%7B%22weight%22%3A%221%2C75%22%2C%22text%22%3A%22Manejo%20b%E1sico%3A%20solo%20cumple%20los%20requisitos%20m%EDnimos.%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22No%20demuestra%20destreza%20con%20el%20software%20propuesto.%22%7D%5D%2C%5B%7B%22weight%22%3A%223%22%2C%22text%22%3A%22El%20dossier%20comunica%20valores%2C%20geometr%EDa%20y%20est%E9tica%20de%20forma%20profesional.%22%7D%2C%7B%22weight%22%3A%222%2C25%22%2C%22text%22%3A%22El%20dossier%20es%20claro%20pero%20falta%20coherencia%20entre%20dise%F1o%20y%20valores.%22%7D%2C%7B%22weight%22%3A%221%2C75%22%2C%22text%22%3A%22Dossier%20incompleto%20o%20maquetaci%F3n%20descuidada.%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22No%20presenta%20el%20dossier%20o%20es%20ininteligible.%22%7D%5D%5D%7D%2C%22title%22%3A%22R%FAbrica%20Manual%20de%20Identidad%20Visual%22%2C%22categories%22%3A%5B%22Calidad%20T%E9cnica%22%2C%22Uso%20de%20herramientas%20CAD%22%2C%22Manual%20de%20identidad%20visual%22%5D%2C%22scores%22%3A%5B%22Excelente%22%2C%22Bien%22%2C%22Insuficiente%22%2C%22Suficiente%22%5D%2C%22descriptions%22%3A%5B%5B%7B%22weight%22%3A%224%22%2C%22text%22%3A%22Trazado%20impecable%3A%20centros%20y%20puntos%20T%20exactos%20y%20se%F1alizados.%22%7D%2C%7B%22weight%22%3A%222%2C50%22%2C%22text%22%3A%22Trazado%20preciso%20pero%20falta%20alguna%20se%F1alizaci%F3n%20t%E9cnica.%22%7D%2C%7B%22weight%22%3A%222%22%2C%22text%22%3A%22Errores%20leves%20de%20precisi%F3n%20en%20los%20enlaces.%22%7D%2C%7B%22weight%22%3A%221.5%22%2C%22text%22%3A%22Trazado%20impreciso%20o%20incompleto.%22%7D%5D%2C%5B%7B%22weight%22%3A%223%22%2C%22text%22%3A%22Domina%20LibreCAD%20y%20Canva%20integrando%20ambos%20sin%20fallos%20de%20formato.%22%7D%2C%7B%22weight%22%3A%222%2C25%22%2C%22text%22%3A%22Uso%20correcto%20de%20herramientas%20con%20alg%FAn%20fallo%20menor%20de%20exportaci%F3n.%22%7D%2C%7B%22weight%22%3A%221%2C75%22%2C%22text%22%3A%22Manejo%20b%E1sico%3A%20solo%20cumple%20los%20requisitos%20m%EDnimos.%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22No%20demuestra%20destreza%20con%20el%20software%20propuesto.%22%7D%5D%2C%5B%7B%22weight%22%3A%223%22%2C%22text%22%3A%22El%20dossier%20comunica%20valores%2C%20geometr%EDa%20y%20est%E9tica%20de%20forma%20profesional.%22%7D%2C%7B%22weight%22%3A%222%2C25%22%2C%22text%22%3A%22El%20dossier%20es%20claro%20pero%20falta%20coherencia%20entre%20dise%F1o%20y%20valores.%22%7D%2C%7B%22weight%22%3A%221%2C75%22%2C%22text%22%3A%22Dossier%20incompleto%20o%20maquetaci%F3n%20descuidada.%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22No%20presenta%20el%20dossier%20o%20es%20ininteligible.%22%7D%5D%5D%2C%22instructions%22%3A%22%3Cp%3EEsta%20es%20la%20herramienta%20principal%20que%20utilizar%E9%20para%20valorar%20vuestro%20Dossier%20Final.%20Consultadla%20mientras%20dise%F1%E1is%3A%3C/p%3E%22%2C%22visible-info%22%3Atrue%2C%22author%22%3A%22Cristina%20Armayones%22%2C%22license%22%3A%22CC-BY-SA%22%2C%22i18n%22%3A%7B%22rubric%22%3A%22R%FAbrica%22%2C%22activity%22%3A%22Actividad%22%2C%22name%22%3A%22Nombre%22%2C%22date%22%3A%22Fecha%22%2C%22score%22%3A%22Puntuaci%F3n%22%2C%22notes%22%3A%22Notas%22%2C%22download%22%3A%22Descargar%22%2C%22msgDelete%22%3A%22%BFSeguro%20que%20desea%20borrar%20todos%20los%20campos%20del%20formulario%3F%22%2C%22reset%22%3A%22Reiniciar%22%2C%22print%22%3A%22Imprimir%22%2C%22apply%22%3A%22Aplicar%22%2C%22newWindow%22%3A%22Ventana%20nueva%22%2C%22msgEndGameScore%22%3A%22Completa%20la%20r%FAbrica%20antes%20de%20guardar%20tu%20puntuaci%F3n.%22%2C%22msgScoreScorm%22%3A%22La%20puntuaci%F3n%20no%20se%20puede%20guardar%20porque%20esta%20p%E1gina%20no%20forma%20parte%20%20de%20un%20paquete%20SCORM.%22%2C%22msgOnlySaveScore%22%3A%22%A1Solo%20puede%20guardar%20la%20puntuaci%F3n%20una%20vez%21%22%2C%22msgYouScore%22%3A%22Su%20puntuaci%F3n%22%2C%22msgOnlySaveAuto%22%3A%22Tu%20puntuaci%F3n%20se%20guardar%E1%20despu%E9s%20de%20cada%20cambio.%20Solo%20puedes%20completarla%20una%20vez.%22%2C%22msgSaveAuto%22%3A%22Tu%20puntuaci%F3n%20se%20guardar%E1%20autom%E1ticamente%20despu%E9s%20de%20cada%20cambio.%22%2C%22msgSeveralScore%22%3A%22Puede%20guardar%20la%20puntuaci%F3n%20tantas%20veces%20como%20quiera%22%2C%22msgYouLastScore%22%3A%22La%20%FAltima%20puntuaci%F3n%20guardada%20es%22%2C%22msgActityComply%22%3A%22Ya%20ha%20realizado%20esta%20actividad.%22%2C%22msgPlaySeveralTimes%22%3A%22Puede%20realizar%20esta%20actividad%20cuantas%20veces%20quiera%22%2C%22msgScore%22%3A%22Puntuaci%F3n%22%2C%22msgWeight%22%3A%22Peso%22%7D%2C%22isScorm%22%3A0%2C%22textButtonScorm%22%3A%22Guardar%20la%20puntuaci%F3n%22%2C%22repeatActivity%22%3Atrue%2C%22weighted%22%3A100%7D</div><p class="exe-rubrics-authorship"><span class="author">Cristina Armayones</span>. <span class="title"><em>Rúbrica Manual de Identidad Visual</em></span> <span class="license">(<a href="https://creativecommons.org/licenses/" rel="license nofollow noopener" target="_blank" title="Creative Commons CC-BY-SA">CC BY-SA</a>)</span></p><ul class="exe-rubrics-strings"><li class="rubric">Rúbrica</li><li class="activity">Actividad</li><li class="name">Nombre</li><li class="date">Fecha</li><li class="score">Puntuación</li><li class="notes">Notas</li><li class="download">Descargar</li><li class="msgDelete">¿Seguro que desea borrar todos los campos del formulario?</li><li class="reset">Reiniciar</li><li class="print">Imprimir</li><li class="apply">Aplicar</li><li class="newWindow">Ventana nueva</li><li class="msgEndGameScore">Completa la rúbrica antes de guardar tu puntuación.</li><li class="msgScoreScorm">La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.</li><li class="msgOnlySaveScore">¡Solo puede guardar la puntuación una vez!</li><li class="msgYouScore">Su puntuación</li><li class="msgOnlySaveAuto">Tu puntuación se guardará después de cada cambio. Solo puedes completarla una vez.</li><li class="msgSaveAuto">Tu puntuación se guardará automáticamente después de cada cambio.</li><li class="msgSeveralScore">Puede guardar la puntuación tantas veces como quiera</li><li class="msgYouLastScore">La última puntuación guardada es</li><li class="msgActityComply">Ya ha realizado esta actividad.</li><li class="msgPlaySeveralTimes">Puede realizar esta actividad cuantas veces quiera</li><li class="msgScore">Puntuación</li><li class="msgWeight">Peso</li></ul></div><div class="exe-rubrics-richtext-data sr-av"><span class="exe-rubrics-instructions-data">%3Cp%3EEsta%20es%20la%20herramienta%20principal%20que%20utilizar%E9%20para%20valorar%20vuestro%20Dossier%20Final.%20Consultadla%20mientras%20dise%F1%E1is%3A%3C/p%3E</span><span class="exe-rubrics-text-after-data"></span></div></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778369248512-rixtgn2cl</odePageId>
+  <odeParentPageId>page-1778355809454-n0h2a12xh</odeParentPageId>
+  <pageName>Crítica constructiva entre agencias</pageName>
+  <odeNavStructureOrder>13</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Crítica constructiva entre agencias</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Crítica constructiva entre agencias</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778369248512-rixtgn2cl</odePageId>
+      <odeBlockId>block-1778369387877-jghcrl33p</odeBlockId>
+      <blockName>Coevaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778369248512-rixtgn2cl</odePageId>
+          <odeBlockId>block-1778369387877-jghcrl33p</odeBlockId>
+          <odeIdeviceId>idevice-1778369387873-tu5wlu2ui</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Al finalizar el proyecto, realizaremos una dinámica de crítica constructiva. Cada grupo evaluará el trabajo de otra agencia utilizando la Diana de Evaluación.Recuerda: El objetivo de esta fase no es juzgar, sino aprender de las soluciones que han encontrado otros compañeros y recibir ideas para mejorar vuestro propio futuro como diseñadores.<br /> </p>
+<dl class="exe-dl">
+<dt>¿En qué os fijaréis?</dt>
+<dd>
+<p><strong>Rigor Técnico:</strong> ¿Se aprecian claramente los trazados?<br /><strong>Identidad de Marca: </strong>¿Es potente visualmente?<br /><strong>Originalidad:</strong> ¿El diseño es innovador?<br /><strong>Explicación:</strong> ¿Se entiende el proceso seguido?<br /></p>
+<p><br /></p>
+<p><img src="{{context_path}}/content/resources/mceclip7.png" /></p>
+<p style="text-align: center;">Elaboración propia. Diana de evaluación. (<a href="Elaboración%20propia.%20Diana%20de%20evaluación.%20(CC%20BY-SA%204.0)" title="">CC BY-SA 4.0</a>)</p>
+</dd>
+</dl>
+<p><br /></p>
+<p><strong></strong></p>
+<p><strong>Recuerda: </strong>El objetivo de esta fase no es juzgar, sino aprender de las soluciones que han encontrado otros compañeros y recibir ideas para mejorar vuestro propio futuro como diseñadores.<br /> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778369387873-tu5wlu2ui","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Al finalizar el proyecto, realizaremos una dinámica de crítica constructiva. Cada grupo evaluará el trabajo de otra agencia utilizando la Diana de Evaluación.Recuerda: El objetivo de esta fase no es juzgar, sino aprender de las soluciones que han encontrado otros compañeros y recibir ideas para mejorar vuestro propio futuro como diseñadores.<br /> </p>\n<dl class=\"exe-dl\">\n<dt>¿En qué os fijaréis?</dt>\n<dd>\n<p><strong>Rigor Técnico:</strong> ¿Se aprecian claramente los trazados?<br /><strong>Identidad de Marca: </strong>¿Es potente visualmente?<br /><strong>Originalidad:</strong> ¿El diseño es innovador?<br /><strong>Explicación:</strong> ¿Se entiende el proceso seguido?<br /></p>\n<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/mceclip7.png\" /></p>\n<p style=\"text-align: center;\">Elaboración propia. Diana de evaluación. (<a href=\"Elaboración%20propia.%20Diana%20de%20evaluación.%20(CC%20BY-SA%204.0)\" title=\"\">CC BY-SA 4.0</a>)</p>\n</dd>\n</dl>\n<p><br /></p>\n<p><strong></strong></p>\n<p><strong>Recuerda: </strong>El objetivo de esta fase no es juzgar, sino aprender de las soluciones que han encontrado otros compañeros y recibir ideas para mejorar vuestro propio futuro como diseñadores.<br /> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moyq9ywj-i1yuq0hms</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moyq9ywj-i1yuq0hms</odePageId>
+      <odeBlockId>block-1778340470170-bqq68lnbj</odeBlockId>
+      <blockName>Justificación y Concreción Curricular</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moyq9ywj-i1yuq0hms</odePageId>
+          <odeBlockId>block-1778340470170-bqq68lnbj</odeBlockId>
+          <odeIdeviceId>idevice-1778340470168-v977qznpd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Esta situación de aprendizaje está diseñada para la materia de <strong>Dibujo Técnico de 4º de ESO</strong>. Se enfoca en la aplicación práctica de las tangencias, transformando el aprendizaje en un reto tangible: la creación de un logotipo corporativo.</p>
+<p>A continuación, en esta sección, el profesorado encontrará información sobre cuestiones curriculares y metodológicas, concretadas en los siguientes elementos:</p>
+<ul>
+<li><a href="concrecion-curricular.html" title="">Concreción curricular</a></li>
+<li><a href="itinerario.html" title="">Itinerario</a></li>
+<li><a href="evaluacion.html" title="">Evaluación</a></li>
+<li><a href="recomendaciones-para-los-docentes.html" title="">Recomendaciones para los docentes</a></li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778340470168-v977qznpd","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta situación de aprendizaje está diseñada para la materia de <strong>Dibujo Técnico de 4º de ESO</strong>. Se enfoca en la aplicación práctica de las tangencias, transformando el aprendizaje en un reto tangible: la creación de un logotipo corporativo.</p>\n<p>A continuación, en esta sección, el profesorado encontrará información sobre cuestiones curriculares y metodológicas, concretadas en los siguientes elementos:</p>\n<ul>\n<li><a href=\"exe-node:page-moyq9ywk-n8rqamifc\" title=\"\">Concreción curricular</a></li>\n<li><a href=\"exe-node:page-moyq9ywk-rbhtffc25\" title=\"\">Itinerario</a></li>\n<li><a href=\"exe-node:page-moyq9ywm-ebwbyi4i6\" title=\"\">Evaluación</a></li>\n<li><a href=\"exe-node:page-moyq9ywm-hkye2r9xa\" title=\"\">Recomendaciones para los docentes</a></li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moyq9ywj-i1yuq0hms</odePageId>
+      <odeBlockId>block-1778341493821-fslielka2</odeBlockId>
+      <blockName>Propuesta didáctica</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moyq9ywj-i1yuq0hms</odePageId>
+          <odeBlockId>block-1778341493821-fslielka2</odeBlockId>
+          <odeIdeviceId>idevice-1778341493813-qzbho6eds</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/mceclip9.png" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778341493813-qzbho6eds","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/mceclip9.png\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moyq9ywk-n8rqamifc</odePageId>
+  <odeParentPageId>page-moyq9ywj-i1yuq0hms</odeParentPageId>
+  <pageName>Concreción curricular</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Concreción curricular</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Concreción curricular</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Concreción curricular</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moyq9ywk-n8rqamifc</odePageId>
+      <odeBlockId>block-1778345211910-uxxxbo9l0</odeBlockId>
+      <blockName>Elementos curriculares</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moyq9ywk-n8rqamifc</odePageId>
+          <odeBlockId>block-1778345211910-uxxxbo9l0</odeBlockId>
+          <odeIdeviceId>idevice-1778345211900-e5goo2uvi</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-fx exe-tabs">
+<p>Las competencias específicas, criterios de evaluación y saberes básicos trabajados en esa situación de aprendizaje son los siguientes:</p>
+<p></p>
+<h2>Competencias específicas</h2>
+<p><strong>Competencia específica 1</strong></p>
+<p>Observar, analizar y valorar la presencia de la geometría en la naturaleza, en el entorno y en el arte, identificando sus estructuras geométricas.</p>
+<p><span style="color: #236fa1; font-size: 10pt;"> <span style="color: #95a5a6;">CCL1, CCL2, CCL3, STEM4, CD1, CPSAA3, CC1, CCEC1, CCEC 2, CCEC4</span></span></p>
+<hr />
+<p><strong>Competencia específica 2</strong></p>
+<p>Realizar propuestas gráficas utilizando tanto el dibujo a mano alzada como el dibujo técnico y elaborando trazados y composiciones en el plano.</p>
+<p><span style="color: #95a5a6; font-size: 10pt;">CCL1, STEM2, CPSAA1, CPSAA3, CPSAA5, CCEC 3, CCEC4</span></p>
+<hr />
+<p><strong>Competencia específica 5</strong></p>
+<p>Hacer uso de las herramientas digitales y aplicaciones específicas de dibujo, en 2D y 3D, para la creación artística. </p>
+<p><span style="color: #95a5a6; font-size: 10pt;">CCL1, STEM3, STEM4, CD2, CD3, CPSAA3, CPSAA5, CE3, CCEC3, CCEC4</span></p>
+<p><br /></p>
+<h2>Criterios de evaluación</h2>
+<p><strong>Criterio 1.1.</strong> Reconocer diferentes tipos de estructuras, formas y relaciones geométricas en la naturaleza, el entorno, el arte y el diseño</p>
+<hr />
+<p><strong>Criterio 2.1.</strong> Analizar mediante la realización de bocetos y croquis a mano alzada la geometría interna de formas bidimensionales.</p>
+<p><strong>Criterio 2.2.</strong> Dibujar formas geométricas poligonales y curvilíneas, resolver tangencias básicas y transformaciones geométricas.</p>
+<p><strong>Criterio 2.3. </strong>Presentar el trabajo realizado con limpieza y precisión en el trazado, tanto a mano alzada como en el trazado geométrico.</p>
+<hr />
+<p><strong>Criterio 5.1. </strong>Adquirir destrezas en el manejo de herramientas y técnicas de dibujo digital en 2D, aplicándolos a la realización de proyectos creativos.</p>
+<p><br /></p>
+<h2>Saberes básicos<br /></h2>
+<p><strong>Bloque A. Fundamentos de la Geometría</strong></p>
+<p><span style="color: #95a5a6;">DBT.4.A.1<strong>. </strong></span>La geometría en la naturaleza y en el entorno. Observación directa e indirecta.</p>
+<p><span style="color: #95a5a6;">DBT.4.A.2.</span> Aplicación del dibujo técnico como elemento de comunicación gráfica y generador de formas.</p>
+<p><span style="color: #95a5a6;">DBT.4.A.4.</span> Presencia de la geometría en las distintas expresiones artísticas (patrimonio arquitectónico, diseño gráfico, cómic, diseño industrial, pintura, etc.). Referentes en el Patrimonio Artístico Andaluz.</p>
+<p><span style="color: #95a5a6;">DBT.4.A.5.</span> Precisión, claridad y limpieza en las ejecuciones. Uso correcto de los materiales propios del Dibujo Técnico.</p>
+<hr />
+<p><strong>Bloque B. Geometría plana</strong></p>
+<p><span style="color: #95a5a6;">DBT.4.B.1.</span> Conceptos y trazados elementales en el plano. Construcciones poligonales. Clasificación de polígonos. Triángulos, cuadriláteros, polígonos regulares y polígonos estrellados. Aplicación de trazados fundamentales para el diseño de redes modulares.</p>
+<p><span style="color: #95a5a6;">DBT.4.B.2.</span> Proporcionalidad, razón de proporción, reglas de proporción. Equivalencia y semejanza.</p>
+<p><span style="color: #95a5a6;">DBT.4.B.3. </span>Transformaciones geométricas en el plano.</p>
+<p><span style="color: #95a5a6;">DBT.4.B.4. </span>Geometría curvilínea, tangencias básicas y enlaces. Definición y trazados.</p>
+<hr />
+<p><strong>Bloque E. Herramientas digitales para el dibujo</strong></p>
+<p><span style="color: #95a5a6;">DBT.4.E.1. </span>Iniciación al dibujo digital en 2D y 3D. Aplicaciones informáticas.</p>
+<p><span style="color: #95a5a6;">DBT.4.E.2.</span> Generación de volúmenes básicos.</p>
+<p><span style="color: #95a5a6;">DBT.4.E.3.</span> Creación digital de un proyecto artístico.</p>
+</div>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778345211900-e5goo2uvi","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"exe-fx exe-tabs\">\n<p>Las competencias específicas, criterios de evaluación y saberes básicos trabajados en esa situación de aprendizaje son los siguientes:</p>\n<p></p>\n<h2>Competencias específicas</h2>\n<p><strong>Competencia específica 1</strong></p>\n<p>Observar, analizar y valorar la presencia de la geometría en la naturaleza, en el entorno y en el arte, identificando sus estructuras geométricas.</p>\n<p><span style=\"color: #236fa1; font-size: 10pt;\"> <span style=\"color: #95a5a6;\">CCL1, CCL2, CCL3, STEM4, CD1, CPSAA3, CC1, CCEC1, CCEC 2, CCEC4</span></span></p>\n<hr />\n<p><strong>Competencia específica 2</strong></p>\n<p>Realizar propuestas gráficas utilizando tanto el dibujo a mano alzada como el dibujo técnico y elaborando trazados y composiciones en el plano.</p>\n<p><span style=\"color: #95a5a6; font-size: 10pt;\">CCL1, STEM2, CPSAA1, CPSAA3, CPSAA5, CCEC 3, CCEC4</span></p>\n<hr />\n<p><strong>Competencia específica 5</strong></p>\n<p>Hacer uso de las herramientas digitales y aplicaciones específicas de dibujo, en 2D y 3D, para la creación artística. </p>\n<p><span style=\"color: #95a5a6; font-size: 10pt;\">CCL1, STEM3, STEM4, CD2, CD3, CPSAA3, CPSAA5, CE3, CCEC3, CCEC4</span></p>\n<p><br /></p>\n<h2>Criterios de evaluación</h2>\n<p><strong>Criterio 1.1.</strong> Reconocer diferentes tipos de estructuras, formas y relaciones geométricas en la naturaleza, el entorno, el arte y el diseño</p>\n<hr />\n<p><strong>Criterio 2.1.</strong> Analizar mediante la realización de bocetos y croquis a mano alzada la geometría interna de formas bidimensionales.</p>\n<p><strong>Criterio 2.2.</strong> Dibujar formas geométricas poligonales y curvilíneas, resolver tangencias básicas y transformaciones geométricas.</p>\n<p><strong>Criterio 2.3. </strong>Presentar el trabajo realizado con limpieza y precisión en el trazado, tanto a mano alzada como en el trazado geométrico.</p>\n<hr />\n<p><strong>Criterio 5.1. </strong>Adquirir destrezas en el manejo de herramientas y técnicas de dibujo digital en 2D, aplicándolos a la realización de proyectos creativos.</p>\n<p><br /></p>\n<h2>Saberes básicos<br /></h2>\n<p><strong>Bloque A. Fundamentos de la Geometría</strong></p>\n<p><span style=\"color: #95a5a6;\">DBT.4.A.1<strong>. </strong></span>La geometría en la naturaleza y en el entorno. Observación directa e indirecta.</p>\n<p><span style=\"color: #95a5a6;\">DBT.4.A.2.</span> Aplicación del dibujo técnico como elemento de comunicación gráfica y generador de formas.</p>\n<p><span style=\"color: #95a5a6;\">DBT.4.A.4.</span> Presencia de la geometría en las distintas expresiones artísticas (patrimonio arquitectónico, diseño gráfico, cómic, diseño industrial, pintura, etc.). Referentes en el Patrimonio Artístico Andaluz.</p>\n<p><span style=\"color: #95a5a6;\">DBT.4.A.5.</span> Precisión, claridad y limpieza en las ejecuciones. Uso correcto de los materiales propios del Dibujo Técnico.</p>\n<hr />\n<p><strong>Bloque B. Geometría plana</strong></p>\n<p><span style=\"color: #95a5a6;\">DBT.4.B.1.</span> Conceptos y trazados elementales en el plano. Construcciones poligonales. Clasificación de polígonos. Triángulos, cuadriláteros, polígonos regulares y polígonos estrellados. Aplicación de trazados fundamentales para el diseño de redes modulares.</p>\n<p><span style=\"color: #95a5a6;\">DBT.4.B.2.</span> Proporcionalidad, razón de proporción, reglas de proporción. Equivalencia y semejanza.</p>\n<p><span style=\"color: #95a5a6;\">DBT.4.B.3. </span>Transformaciones geométricas en el plano.</p>\n<p><span style=\"color: #95a5a6;\">DBT.4.B.4. </span>Geometría curvilínea, tangencias básicas y enlaces. Definición y trazados.</p>\n<hr />\n<p><strong>Bloque E. Herramientas digitales para el dibujo</strong></p>\n<p><span style=\"color: #95a5a6;\">DBT.4.E.1. </span>Iniciación al dibujo digital en 2D y 3D. Aplicaciones informáticas.</p>\n<p><span style=\"color: #95a5a6;\">DBT.4.E.2.</span> Generación de volúmenes básicos.</p>\n<p><span style=\"color: #95a5a6;\">DBT.4.E.3.</span> Creación digital de un proyecto artístico.</p>\n</div>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moyq9ywk-rbhtffc25</odePageId>
+  <odeParentPageId>page-moyq9ywj-i1yuq0hms</odeParentPageId>
+  <pageName>Itinerario</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Itinerario</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Itinerario</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moyq9ywk-rbhtffc25</odePageId>
+      <odeBlockId>block-1778350264539-a19c3nifr</odeBlockId>
+      <blockName>Cronograma</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moyq9ywk-rbhtffc25</odePageId>
+          <odeBlockId>block-1778350264539-a19c3nifr</odeBlockId>
+          <odeIdeviceId>idevice-1778350264529-zxgfoof80</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Línea temporal proyecto 'Geometría con Identidad'.png" /></p>
+<p style="text-align: center;">Elaboración propia. <em title="">Cronograma de la SdA</em>. (<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a>)</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778350264529-zxgfoof80","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Línea temporal proyecto 'Geometría con Identidad'.png\" /></p>\n<p style=\"text-align: center;\">Elaboración propia. <em title=\"\">Cronograma de la SdA</em>. (<a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.es\">CC BY-SA 4.0</a>)</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moyq9ywk-rbhtffc25</odePageId>
+      <odeBlockId>block-1778347868268-8isjkyhjg</odeBlockId>
+      <blockName>Secuenciación didáctica</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moyq9ywk-rbhtffc25</odePageId>
+          <odeBlockId>block-1778347868268-8isjkyhjg</odeBlockId>
+          <odeIdeviceId>idevice-1778347868259-kf7fe2dw8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" cellpadding="20" style="width: 100.047%; height: 531.588px; border-color: #ced4d9; border-style: solid;">
+<tbody>
+<tr style="height: 36.7875px;">
+<td style="text-align: center; background-color: #ecf0f1; width: 33.4837%; height: 36.7875px; border: 1px solid #ced4d9;" colspan="2"><span style="font-size: 12pt; font-family: helvetica, arial, sans-serif;"><strong>Tareas</strong></span><br /></td>
+<td style="width: 30.4075%; text-align: center; height: 36.7875px; background-color: #ecf0f1; border: 1px solid #ced4d9;"><span style="font-size: 12pt; font-family: helvetica, arial, sans-serif;"><strong>Objetivos</strong></span></td>
+<td style="width: 11.5951%; text-align: center; height: 36.7875px; background-color: #ecf0f1; border: 1px solid #ced4d9;"><span style="font-size: 12pt; font-family: helvetica, arial, sans-serif;"><strong>Sesiones</strong></span></td>
+<td style="width: 24.4916%; text-align: center; height: 36.7875px; background-color: #ecf0f1; border: 1px solid #ced4d9;"><span style="font-size: 12pt; font-family: helvetica, arial, sans-serif;"><strong>Criterios de evaluación</strong></span></td>
+</tr>
+<tr style="height: 71.8px;">
+<td colspan="2" style="width: 33.4837%; height: 71.8px; border: 1px solid #ced4d9;"><span style="font-family: helvetica, arial, sans-serif; color: #7e8c8d;">Caza de tangencias</span><br /></td>
+<td style="width: 30.4075%; height: 71.8px; border: 1px solid #ced4d9;"><span style="font-family: helvetica, arial, sans-serif; color: #7e8c8d;">Fotografía y detección de enlaces en el entorno escolar.</span></td>
+<td style="width: 11.5951%; height: 71.8px; text-align: center; border: 1px solid #ced4d9;"><span style="font-family: helvetica, arial, sans-serif; color: #7e8c8d;">1</span></td>
+<td style="width: 24.4916%; height: 71.8px; text-align: center; border: 1px solid #ced4d9;">
+<p><span style="font-family: helvetica, arial, sans-serif; color: #7e8c8d;">1.1 / 2.1</span></p>
+</td>
+</tr>
+<tr style="height: 56.8px;">
+<td colspan="2" style="width: 33.4837%; height: 56.8px; background-color: #ecf0f1; border: 1px solid #ced4d9;">
+<p><span style="font-family: helvetica, arial, sans-serif; color: #7e8c8d;">Anatomía de un logo</span></p>
+</td>
+<td style="width: 30.4075%; height: 56.8px; background-color: #ecf0f1; border: 1px solid #ced4d9;"><span style="font-family: helvetica, arial, sans-serif; color: #7e8c8d;">Análisis de la construcción geométrica de marcas reales. </span></td>
+<td style="width: 11.5951%; height: 56.8px; background-color: #ecf0f1; text-align: center; border: 1px solid #ced4d9;"><span style="font-family: helvetica, arial, sans-serif; color: #7e8c8d;">2</span></td>
+<td style="width: 24.4916%; height: 56.8px; background-color: #ecf0f1; text-align: center; border: 1px solid #ced4d9;"><span style="font-family: helvetica, arial, sans-serif; color: #7e8c8d;">2.1 / 2.2</span></td>
+</tr>
+<tr style="height: 0px;">
+<td rowspan="4" style="height: 258.2px; width: 11.1218%; border: 1px solid #ced4d9;"><span style="font-family: helvetica, arial, sans-serif; color: #7e8c8d;">Proyecto</span><br /></td>
+<td style="height: 79px; width: 22.3619%; text-align: left; border: 1px solid #ced4d9;" rowspan="2">
+<p><span style="color: #95a5a6; font-family: helvetica, arial, sans-serif;"><strong><span style="font-size: 10pt;">FASE 1 _ IDEACIÓN</span></strong></span></p>
+<span style="font-family: helvetica, arial, sans-serif; color: #7e8c8d;">El alma de la marca</span><br /></td>
+<td style="height: 79px; width: 30.4075%; text-align: left; border: 1px solid #ced4d9;" rowspan="2"><span style="font-family: helvetica, arial, sans-serif; color: #7e8c8d;">Creación de briefing, moodboard y selección de paleta cromática.</span><br /></td>
+<td style="height: 79px; width: 11.5951%; text-align: center; border: 1px solid #ced4d9;" rowspan="2"><span style="font-family: helvetica, arial, sans-serif; color: #7e8c8d;">1</span></td>
+<td style="height: 79px; width: 24.4916%; text-align: center; border: 1px solid #ced4d9;" rowspan="2"><span style="font-family: helvetica, arial, sans-serif; color: #7e8c8d;">2.1 / 2.2</span></td>
+</tr>
+<tr style="height: 79px;"></tr>
+<tr style="height: 89.6px;">
+<td style="width: 22.3619%; height: 89.6px; background-color: #ecf0f1; border: 1px solid #ced4d9;">
+<p><span style="font-size: 10pt; color: #95a5a6; font-family: helvetica, arial, sans-serif;"><strong>FASE 2 _ CONSTRUCCIÓN</strong></span></p>
+<p><span style="font-family: helvetica, arial, sans-serif; color: #7e8c8d;">El esqueleto geométrico</span></p>
+</td>
+<td style="width: 30.4075%; height: 89.6px; background-color: #ecf0f1; border: 1px solid #ced4d9;"><span style="font-family: helvetica, arial, sans-serif; color: #7e8c8d;">Lámina Técnica: Trazado manual del logotipo con precisión.</span></td>
+<td style="width: 11.5951%; height: 89.6px; background-color: #ecf0f1; text-align: center; border: 1px solid #ced4d9;"><span style="font-family: helvetica, arial, sans-serif; color: #7e8c8d;">2</span></td>
+<td style="width: 24.4916%; height: 89.6px; background-color: #ecf0f1; text-align: center; border: 1px solid #ced4d9;"><span style="font-family: helvetica, arial, sans-serif; color: #7e8c8d;">2.2 / 2.3</span></td>
+</tr>
+<tr style="height: 89.6px;">
+<td style="width: 22.3619%; height: 89.6px; border: 1px solid #ced4d9;">
+<p><span style="font-size: 10pt; color: #95a5a6; font-family: helvetica, arial, sans-serif;"><strong>FASE 3 _ DIGITALIZACIÓN</strong></span></p>
+<p><span style="font-family: helvetica, arial, sans-serif; color: #7e8c8d;">Diseño final en CAD</span></p>
+</td>
+<td style="width: 30.4075%; height: 89.6px; border: 1px solid #ced4d9;"><span style="font-family: helvetica, arial, sans-serif; color: #7e8c8d;">Traslado del diseño manual al software de dibujo asistido. </span></td>
+<td style="width: 11.5951%; height: 89.6px; text-align: center; border: 1px solid #ced4d9;"><span style="font-family: helvetica, arial, sans-serif; color: #7e8c8d;">1</span></td>
+<td style="width: 24.4916%; height: 89.6px; text-align: center; border: 1px solid #ced4d9;"><span style="font-family: helvetica, arial, sans-serif; color: #7e8c8d;">5.1</span></td>
+</tr>
+<tr style="height: 108px;">
+<td style="height: 108px; width: 33.4837%; background-color: #ecf0f1; border: 1px solid #ced4d9;" colspan="2">
+<p><span style="font-family: helvetica, arial, sans-serif; color: #7e8c8d;">Dossier final y coevaluación</span></p>
+</td>
+<td style="width: 30.4075%; height: 108px; background-color: #ecf0f1; border: 1px solid #ced4d9;"><span style="font-family: helvetica, arial, sans-serif; color: #7e8c8d;">Elaboración del ‘’Manual de Identidad Visual’’, publicación en Issuu y crítica constructiva (coevaluación).</span></td>
+<td style="width: 11.5951%; height: 108px; background-color: #ecf0f1; text-align: center; border: 1px solid #ced4d9;"><span style="font-family: helvetica, arial, sans-serif; color: #7e8c8d;">1</span></td>
+<td style="width: 24.4916%; height: 108px; background-color: #ecf0f1; text-align: center; border: 1px solid #ced4d9;"><span style="font-family: helvetica, arial, sans-serif; color: #7e8c8d;">5.2</span></td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778347868259-kf7fe2dw8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" cellpadding=\"20\" style=\"width: 100.047%; height: 531.588px; border-color: #ced4d9; border-style: solid;\">\n<tbody>\n<tr style=\"height: 36.7875px;\">\n<td style=\"text-align: center; background-color: #ecf0f1; width: 33.4837%; height: 36.7875px; border: 1px solid #ced4d9;\" colspan=\"2\"><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\"><strong>Tareas</strong></span><br /></td>\n<td style=\"width: 30.4075%; text-align: center; height: 36.7875px; background-color: #ecf0f1; border: 1px solid #ced4d9;\"><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\"><strong>Objetivos</strong></span></td>\n<td style=\"width: 11.5951%; text-align: center; height: 36.7875px; background-color: #ecf0f1; border: 1px solid #ced4d9;\"><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\"><strong>Sesiones</strong></span></td>\n<td style=\"width: 24.4916%; text-align: center; height: 36.7875px; background-color: #ecf0f1; border: 1px solid #ced4d9;\"><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\"><strong>Criterios de evaluación</strong></span></td>\n</tr>\n<tr style=\"height: 71.8px;\">\n<td colspan=\"2\" style=\"width: 33.4837%; height: 71.8px; border: 1px solid #ced4d9;\"><span style=\"font-family: helvetica, arial, sans-serif; color: #7e8c8d;\">Caza de tangencias</span><br /></td>\n<td style=\"width: 30.4075%; height: 71.8px; border: 1px solid #ced4d9;\"><span style=\"font-family: helvetica, arial, sans-serif; color: #7e8c8d;\">Fotografía y detección de enlaces en el entorno escolar.</span></td>\n<td style=\"width: 11.5951%; height: 71.8px; text-align: center; border: 1px solid #ced4d9;\"><span style=\"font-family: helvetica, arial, sans-serif; color: #7e8c8d;\">1</span></td>\n<td style=\"width: 24.4916%; height: 71.8px; text-align: center; border: 1px solid #ced4d9;\">\n<p><span style=\"font-family: helvetica, arial, sans-serif; color: #7e8c8d;\">1.1 / 2.1</span></p>\n</td>\n</tr>\n<tr style=\"height: 56.8px;\">\n<td colspan=\"2\" style=\"width: 33.4837%; height: 56.8px; background-color: #ecf0f1; border: 1px solid #ced4d9;\">\n<p><span style=\"font-family: helvetica, arial, sans-serif; color: #7e8c8d;\">Anatomía de un logo</span></p>\n</td>\n<td style=\"width: 30.4075%; height: 56.8px; background-color: #ecf0f1; border: 1px solid #ced4d9;\"><span style=\"font-family: helvetica, arial, sans-serif; color: #7e8c8d;\">Análisis de la construcción geométrica de marcas reales. </span></td>\n<td style=\"width: 11.5951%; height: 56.8px; background-color: #ecf0f1; text-align: center; border: 1px solid #ced4d9;\"><span style=\"font-family: helvetica, arial, sans-serif; color: #7e8c8d;\">2</span></td>\n<td style=\"width: 24.4916%; height: 56.8px; background-color: #ecf0f1; text-align: center; border: 1px solid #ced4d9;\"><span style=\"font-family: helvetica, arial, sans-serif; color: #7e8c8d;\">2.1 / 2.2</span></td>\n</tr>\n<tr style=\"height: 0px;\">\n<td rowspan=\"4\" style=\"height: 258.2px; width: 11.1218%; border: 1px solid #ced4d9;\"><span style=\"font-family: helvetica, arial, sans-serif; color: #7e8c8d;\">Proyecto</span><br /></td>\n<td style=\"height: 79px; width: 22.3619%; text-align: left; border: 1px solid #ced4d9;\" rowspan=\"2\">\n<p><span style=\"color: #95a5a6; font-family: helvetica, arial, sans-serif;\"><strong><span style=\"font-size: 10pt;\">FASE 1 _ IDEACIÓN</span></strong></span></p>\n<span style=\"font-family: helvetica, arial, sans-serif; color: #7e8c8d;\">El alma de la marca</span><br /></td>\n<td style=\"height: 79px; width: 30.4075%; text-align: left; border: 1px solid #ced4d9;\" rowspan=\"2\"><span style=\"font-family: helvetica, arial, sans-serif; color: #7e8c8d;\">Creación de briefing, moodboard y selección de paleta cromática.</span><br /></td>\n<td style=\"height: 79px; width: 11.5951%; text-align: center; border: 1px solid #ced4d9;\" rowspan=\"2\"><span style=\"font-family: helvetica, arial, sans-serif; color: #7e8c8d;\">1</span></td>\n<td style=\"height: 79px; width: 24.4916%; text-align: center; border: 1px solid #ced4d9;\" rowspan=\"2\"><span style=\"font-family: helvetica, arial, sans-serif; color: #7e8c8d;\">2.1 / 2.2</span></td>\n</tr>\n<tr style=\"height: 79px;\"></tr>\n<tr style=\"height: 89.6px;\">\n<td style=\"width: 22.3619%; height: 89.6px; background-color: #ecf0f1; border: 1px solid #ced4d9;\">\n<p><span style=\"font-size: 10pt; color: #95a5a6; font-family: helvetica, arial, sans-serif;\"><strong>FASE 2 _ CONSTRUCCIÓN</strong></span></p>\n<p><span style=\"font-family: helvetica, arial, sans-serif; color: #7e8c8d;\">El esqueleto geométrico</span></p>\n</td>\n<td style=\"width: 30.4075%; height: 89.6px; background-color: #ecf0f1; border: 1px solid #ced4d9;\"><span style=\"font-family: helvetica, arial, sans-serif; color: #7e8c8d;\">Lámina Técnica: Trazado manual del logotipo con precisión.</span></td>\n<td style=\"width: 11.5951%; height: 89.6px; background-color: #ecf0f1; text-align: center; border: 1px solid #ced4d9;\"><span style=\"font-family: helvetica, arial, sans-serif; color: #7e8c8d;\">2</span></td>\n<td style=\"width: 24.4916%; height: 89.6px; background-color: #ecf0f1; text-align: center; border: 1px solid #ced4d9;\"><span style=\"font-family: helvetica, arial, sans-serif; color: #7e8c8d;\">2.2 / 2.3</span></td>\n</tr>\n<tr style=\"height: 89.6px;\">\n<td style=\"width: 22.3619%; height: 89.6px; border: 1px solid #ced4d9;\">\n<p><span style=\"font-size: 10pt; color: #95a5a6; font-family: helvetica, arial, sans-serif;\"><strong>FASE 3 _ DIGITALIZACIÓN</strong></span></p>\n<p><span style=\"font-family: helvetica, arial, sans-serif; color: #7e8c8d;\">Diseño final en CAD</span></p>\n</td>\n<td style=\"width: 30.4075%; height: 89.6px; border: 1px solid #ced4d9;\"><span style=\"font-family: helvetica, arial, sans-serif; color: #7e8c8d;\">Traslado del diseño manual al software de dibujo asistido. </span></td>\n<td style=\"width: 11.5951%; height: 89.6px; text-align: center; border: 1px solid #ced4d9;\"><span style=\"font-family: helvetica, arial, sans-serif; color: #7e8c8d;\">1</span></td>\n<td style=\"width: 24.4916%; height: 89.6px; text-align: center; border: 1px solid #ced4d9;\"><span style=\"font-family: helvetica, arial, sans-serif; color: #7e8c8d;\">5.1</span></td>\n</tr>\n<tr style=\"height: 108px;\">\n<td style=\"height: 108px; width: 33.4837%; background-color: #ecf0f1; border: 1px solid #ced4d9;\" colspan=\"2\">\n<p><span style=\"font-family: helvetica, arial, sans-serif; color: #7e8c8d;\">Dossier final y coevaluación</span></p>\n</td>\n<td style=\"width: 30.4075%; height: 108px; background-color: #ecf0f1; border: 1px solid #ced4d9;\"><span style=\"font-family: helvetica, arial, sans-serif; color: #7e8c8d;\">Elaboración del ‘’Manual de Identidad Visual’’, publicación en Issuu y crítica constructiva (coevaluación).</span></td>\n<td style=\"width: 11.5951%; height: 108px; background-color: #ecf0f1; text-align: center; border: 1px solid #ced4d9;\"><span style=\"font-family: helvetica, arial, sans-serif; color: #7e8c8d;\">1</span></td>\n<td style=\"width: 24.4916%; height: 108px; background-color: #ecf0f1; text-align: center; border: 1px solid #ced4d9;\"><span style=\"font-family: helvetica, arial, sans-serif; color: #7e8c8d;\">5.2</span></td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moyq9ywm-ebwbyi4i6</odePageId>
+  <odeParentPageId>page-moyq9ywj-i1yuq0hms</odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moyq9ywm-ebwbyi4i6</odePageId>
+      <odeBlockId>block-1778351093219-kweyx8zbj</odeBlockId>
+      <blockName>Instrumentos de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moyq9ywm-ebwbyi4i6</odePageId>
+          <odeBlockId>block-1778351093219-kweyx8zbj</odeBlockId>
+          <odeIdeviceId>idevice-1778351093214-lqq3t5k0b</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La evaluación formativa es esencial para validar el funcionamiento de nuestra secuencia didáctica y el progreso del grupo. Siguiendo la visión de Hattie (2017), el valor de la evaluación reside en su capacidad para informar la toma de decisiones: docentes y estudiantes utilizan las evidencias de logro para definir los pasos a seguir. Estos resultados actúan como el motor de mejora necesario para que los alumnos desarrollen con éxito sus competencias. Para facilitar esta tarea, disponemos de una batería de herramientas específicas para cada momento clave.</p>
+<p><br /></p>
+<div class="exe-fx exe-paginated">
+<h2><br /></h2>
+<p><img src="{{context_path}}/content/resources/1.png" /></p>
+<h2><br /></h2>
+<p><img src="{{context_path}}/content/resources/2.png" /></p>
+<h2><br /></h2>
+<p><img src="{{context_path}}/content/resources/3.png" /></p>
+<h2><br /></h2>
+<p><img src="{{context_path}}/content/resources/4.png" /></p>
+<h2><br /></h2>
+<p><img src="{{context_path}}/content/resources/5.png" /></p>
+</div>
+<p style="text-align: center;">Elaboración propia. Evaluación de la SdA. (<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" title="">CC BY-SA 4.0</a>)</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778351093214-lqq3t5k0b","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La evaluación formativa es esencial para validar el funcionamiento de nuestra secuencia didáctica y el progreso del grupo. Siguiendo la visión de Hattie (2017), el valor de la evaluación reside en su capacidad para informar la toma de decisiones: docentes y estudiantes utilizan las evidencias de logro para definir los pasos a seguir. Estos resultados actúan como el motor de mejora necesario para que los alumnos desarrollen con éxito sus competencias. Para facilitar esta tarea, disponemos de una batería de herramientas específicas para cada momento clave.</p>\n<p><br /></p>\n<div class=\"exe-fx exe-paginated\">\n<h2><br /></h2>\n<p><img src=\"{{context_path}}/content/resources/1.png\" /></p>\n<h2><br /></h2>\n<p><img src=\"{{context_path}}/content/resources/2.png\" /></p>\n<h2><br /></h2>\n<p><img src=\"{{context_path}}/content/resources/3.png\" /></p>\n<h2><br /></h2>\n<p><img src=\"{{context_path}}/content/resources/4.png\" /></p>\n<h2><br /></h2>\n<p><img src=\"{{context_path}}/content/resources/5.png\" /></p>\n</div>\n<p style=\"text-align: center;\">Elaboración propia. Evaluación de la SdA. (<a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.es\" title=\"\">CC BY-SA 4.0</a>)</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moyq9ywm-hkye2r9xa</odePageId>
+  <odeParentPageId>page-moyq9ywj-i1yuq0hms</odeParentPageId>
+  <pageName>Recomendaciones para los docentes</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recomendaciones para los docentes</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recomendaciones para los docentes</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moyq9ywm-hkye2r9xa</odePageId>
+      <odeBlockId>block-1778370652197-9kd8zeyvg</odeBlockId>
+      <blockName>Tips</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moyq9ywm-hkye2r9xa</odePageId>
+          <odeBlockId>block-1778370652197-9kd8zeyvg</odeBlockId>
+          <odeIdeviceId>idevice-1778370652196-pgmuwexyx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Este proyecto es flexible y está pensado para que pueda adaptarse a la programación, a las necesidades del alumnado y a la realidad del aula. Sin embargo, cabe destacar que el diseño de las tareas sigue un orden lógico donde los aprendizajes se van construyendo en cadena. Por ello, se sugiere seguir la secuencia establecida para garantizar la lógica del aprendizaje, incluso si se decide simplificar algunas actividades. Para facilitar esta implementación, a continuación se detallan varias orientaciones clave.</p>
+<p> </p>
+<div class="exe-fx exe-carousel">
+<h2>Manual ‘Errores comunes en LibreCAD’</h2>
+<p>Poner a disposición del alumnado un documento en el aula virtual y en el Padelt del proyecto en el que se recopilen y es de solución a los errores más comunes del software CAD.</p>
+<h2>La Figura del "Experto/a Digital"</h2>
+<p>Fomentar el aprendizaje entre pares nombrando a un alumno/a por grupo que domine la herramienta (Canva o LibreCAD) para que actúe como soporte técnico de nivel 1 antes de acudir al docente.</p>
+<h2>Plan B (Analógico/Híbrido)</h2>
+<p>Si falla la conexión a internet para usar Canva o Issuu o si no ha sido posible la reserva de portátiles, el alumnado siempre debe tener su cuaderno de bocetos y láminas físicas. El trabajo puede continuar de forma manual y digitalizarse en casa o en la siguiente sesión, asegurando que el criterio de evaluación se pueda cumplir igualmente.  </p>
+<h2>Uso de Software Web o Portable</h2>
+<p>Priorizar herramientas que no requieran instalaciones complejas (como la versión online de Canva o versiones portables de LibreCAD en USB) para evitar bloqueos por permisos de administrador en los equipos del centro.</p>
+<h2>Soporte Multiplataforma</h2>
+<p>Utilizar herramientas que funcionen tanto en PC como en tablet o móvil, para que, si un dispositivo falla, se pueda continuar en otro.</p>
+</div>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778370652196-pgmuwexyx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este proyecto es flexible y está pensado para que pueda adaptarse a la programación, a las necesidades del alumnado y a la realidad del aula. Sin embargo, cabe destacar que el diseño de las tareas sigue un orden lógico donde los aprendizajes se van construyendo en cadena. Por ello, se sugiere seguir la secuencia establecida para garantizar la lógica del aprendizaje, incluso si se decide simplificar algunas actividades. Para facilitar esta implementación, a continuación se detallan varias orientaciones clave.</p>\n<p> </p>\n<div class=\"exe-fx exe-carousel\">\n<h2>Manual ‘Errores comunes en LibreCAD’</h2>\n<p>Poner a disposición del alumnado un documento en el aula virtual y en el Padelt del proyecto en el que se recopilen y es de solución a los errores más comunes del software CAD.</p>\n<h2>La Figura del \"Experto/a Digital\"</h2>\n<p>Fomentar el aprendizaje entre pares nombrando a un alumno/a por grupo que domine la herramienta (Canva o LibreCAD) para que actúe como soporte técnico de nivel 1 antes de acudir al docente.</p>\n<h2>Plan B (Analógico/Híbrido)</h2>\n<p>Si falla la conexión a internet para usar Canva o Issuu o si no ha sido posible la reserva de portátiles, el alumnado siempre debe tener su cuaderno de bocetos y láminas físicas. El trabajo puede continuar de forma manual y digitalizarse en casa o en la siguiente sesión, asegurando que el criterio de evaluación se pueda cumplir igualmente.  </p>\n<h2>Uso de Software Web o Portable</h2>\n<p>Priorizar herramientas que no requieran instalaciones complejas (como la versión online de Canva o versiones portables de LibreCAD en USB) para evitar bloqueos por permisos de administrador en los equipos del centro.</p>\n<h2>Soporte Multiplataforma</h2>\n<p>Utilizar herramientas que funcionen tanto en PC como en tablet o móvil, para que, si un dispositivo falla, se pueda continuar en otro.</p>\n</div>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moyq9ywm-hkye2r9xa</odePageId>
+      <odeBlockId>block-1778373472450-abgd4ld11</odeBlockId>
+      <blockName>Recursos de Gestión:</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moyq9ywm-hkye2r9xa</odePageId>
+          <odeBlockId>block-1778373472450-abgd4ld11</odeBlockId>
+          <odeIdeviceId>idevice-1778373472447-nrsfx3xr8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para la gestión y planificación de este proyecto, utilizo el siguiente escritorio virtual de <strong>Symbaloo</strong>, donde recopilo herramientas de gestión y diseño de materiales.</p>
+<p><a href="https://www.symbaloo.com/shared/AAAAAe1GLbEAA41-5EXXHg==" title=""><img src="{{context_path}}/content/resources/mceclip22.png" /></a></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778373472447-nrsfx3xr8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para la gestión y planificación de este proyecto, utilizo el siguiente escritorio virtual de <strong>Symbaloo</strong>, donde recopilo herramientas de gestión y diseño de materiales.</p>\n<p><a href=\"https://www.symbaloo.com/shared/AAAAAe1GLbEAA41-5EXXHg==\" title=\"\"><img src=\"{{context_path}}/content/resources/mceclip22.png\" /></a></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778355840985-o8u0njzji</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos y descarga</pageName>
+  <odeNavStructureOrder>13</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos y descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Créditos y descarga</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778355840985-o8u0njzji</odePageId>
+      <odeBlockId>block-1778373068607-k2qm4aiem</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778355840985-o8u0njzji</odePageId>
+          <odeBlockId>block-1778373068607-k2qm4aiem</odeBlockId>
+          <odeIdeviceId>idevice-1778373068602-utbgwi2uj</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info" height="321" style="width: 90.8559%; height: 153.2px;"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr style="height: 40.8px;">
+<th style="width: 25.2269%; height: 40.8px;">Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">GEOMETRÍA CON IDENTIDAD</span></td>
+</tr>
+<tr style="height: 30.8px;">
+<th style="width: 25.2269%; height: 30.8px;">Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">-</span></td>
+</tr>
+<tr style="height: 40.8px;">
+<th style="width: 25.2269%; height: 40.8px;">Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Cristina Armayones Gracia</span></td>
+</tr>
+<tr style="height: 40.8px;">
+<th style="width: 25.2269%; height: 40.8px;">Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
